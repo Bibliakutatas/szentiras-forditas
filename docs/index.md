@@ -88,6 +88,7 @@
   <li><strong><a href="brit-chadashah/08-korintim-bet/01/">Iggeret Sheniyah el ha-Korintim (Korinthusiakhoz írt második levél) (1–13. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/09-galatim/01/">Iggeret el ha-Galatim (Galatákhoz írt levél) (1–6. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/10-efesim/01/">Iggeret el ha-Efesim (Efézusiakhoz írt levél) (1–6. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/11-filipim/01/">Iggeret el ha-Filipim (Filippibeliekhez írt levél) (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
 </ul>
 
 </details>
