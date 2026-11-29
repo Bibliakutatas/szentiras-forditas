@@ -85,6 +85,7 @@
   <li><strong><a href="brit-chadashah/05-maasei-hashlichim/01/">Ma'asei HaShlichim (Apostolok cselekedetei) (1–28. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/06-romiyim/01/">Iggeret el ha-Romiyim (Rómaiakhoz írt levél) (1–16. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/07-korintim-alef/01/">Iggeret Rishonah el ha-Korintim (Korinthusiakhoz írt első levél) (1–16. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/08-korintim-bet/01/">Iggeret Sheniyah el ha-Korintim (Korinthusiakhoz írt második levél) (1. fejezet – folyamatban)</a>:</strong> Elindult.</li>
 </ul>
 
 </details>
