@@ -23,6 +23,7 @@ theme:
 
 nav:
   - Kezdőlap (Alapelvek): index.md
+  - Olvasási útmutató: olvasasi-utmutato.md
   - Tanakh (Ószövetség):
     - Torah:
       - Bereshit / Genesis:
