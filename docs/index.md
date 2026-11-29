@@ -104,6 +104,7 @@
   <li><strong><a href="brit-chadashah/24-yochanan-bet/01/">Iggeret Sheniyah shel Yochanan (János második levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/25-yochanan-gimel/01/">Iggeret Shlishit shel Yochanan (János harmadik levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/26-yehudah/01/">Iggeret Yehudah (Júdás levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/27-chazon/01/">Chazon Yochanan (Jelenések könyve) (1. fejezet – folyamatban)</a>:</strong> Elindult.</li>
 </ul>
 
 </details>
