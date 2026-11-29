@@ -90,6 +90,7 @@
   <li><strong><a href="brit-chadashah/10-efesim/01/">Iggeret el ha-Efesim (Efézusiakhoz írt levél) (1–6. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/11-filipim/01/">Iggeret el ha-Filipim (Filippibeliekhez írt levél) (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/12-kolosim/01/">Iggeret el ha-Kolosim (Kolossébeliekhez írt levél) (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/13-tesalonikim-alef/01/">Iggeret Rishonah el ha-Tesalonikim (Thesszalonikabeliekhez írt első levél) (1–4. fejezet – folyamatban)</a>:</strong> Folyamatban.</li>
 </ul>
 
 </details>
