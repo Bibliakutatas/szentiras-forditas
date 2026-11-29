@@ -98,6 +98,7 @@
   <li><strong><a href="brit-chadashah/18-filemon/01/">Iggeret el Filemon (Filemonhoz írt levél) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/19-ivrim/01/">Iggeret el ha-Ivrim (Zsidókhoz írt levél) (1–13. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/20-yaakov/01/">Iggeret Ya'akov (Jakab levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/21-kefa-alef/01/">Iggeret Rishonah shel Kefa (Péter első levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
 </ul>
 
 </details>
