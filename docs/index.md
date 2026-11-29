@@ -101,6 +101,7 @@
   <li><strong><a href="brit-chadashah/21-kefa-alef/01/">Iggeret Rishonah shel Kefa (Péter első levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/22-kefa-bet/01/">Iggeret Sheniyah shel Kefa (Péter második levele) (1–3. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/23-yochanan-alef/01/">Iggeret Rishonah shel Yochanan (János első levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/24-yochanan-bet/01/">Iggeret Sheniyah shel Yochanan (János második levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
 </ul>
 
 </details>
