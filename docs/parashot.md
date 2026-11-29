@@ -46,7 +46,7 @@ A zsinagógai és messiási hagyomány szerint a **Tóra** öt könyve **54 heti
 | # | Parashah neve | Tóra | Haftarah (Próféták) | Brit Chadashah (CJB) |
 | :--- | :--- | :--- | :--- | :--- |
 | 24 | **Vayikra** (*És szólította*) | [Vayikra 1,1–5,26](tanakh/03-vayikra/01.md) | [Jeshajahu 43,21–44,23](tanakh/12-jeshajahu/43.md) | [Zsidók 10,1–14](brit-chadashah/19-ivrim/10.md) |
-| 25 | **Tzav** (*Parancsold meg*) | [Vayikra 6,1–8,36](tanakh/03-vayikra/06.md) | [Jirmijahu 7,21–8,3](tanakh/13-jirmijahu/07.md); [9,22–23](tanakh/13-jirmijahu/09.md) | [Markus 12,28–34](brit-chadashah/02-markus/12.md); [Zsidók 7,23–28](brit-chadashah/19-ivrim/07.md) |
+| 25 | **Tzav** (*Parancsold meg*) | [Vayikra 6,1–8,36](tanakh/03-vayikra/06.md) | [Jirmijahu 7,21–8,3](tanakh/13-jirmijahu/7.md); [9,22–23](tanakh/13-jirmijahu/9.md) | [Markus 12,28–34](brit-chadashah/02-markus/12.md); [Zsidók 7,23–28](brit-chadashah/19-ivrim/07.md) |
 | 26 | **Shemini** (*Nyolcadik*) | [Vayikra 9,1–11,47](tanakh/03-vayikra/09.md) | [2Shmuel 6,1–7,17](tanakh/09-shmuel-bet/06.md) | [Ma'asei HaShlichim 10,1–35](brit-chadashah/05-maasei-hashlichim/10.md); [1Kefa 1,14–16](brit-chadashah/21-kefa-alef/01.md) |
 | 27 | **Tazria** (*Fogantat*) | [Vayikra 12,1–13,59](tanakh/03-vayikra/12.md) | [2Melakhim 4,42–5,19](tanakh/11-melakhim-bet/04.md) | [Mattitjáhú 8,1–4](brit-chadashah/01-mattitjahu/08.md); [Lukas 2,22–24](brit-chadashah/03-lukas/02.md) |
 | 28 | **Metzora** (*Poklos*) | [Vayikra 14,1–15,33](tanakh/03-vayikra/14.md) | [2Melakhim 7,3–20](tanakh/11-melakhim-bet/07.md) | [Mattitjáhú 9,20–26](brit-chadashah/01-mattitjahu/09.md); [Lukas 17,11–19](brit-chadashah/03-lukas/17.md) |
@@ -70,8 +70,8 @@ A zsinagógai és messiási hagyomány szerint a **Tóra** öt könyve **54 heti
 | 39 | **Chukat** (*Rendelkezés*) | [Bemidbar 19,1–22,1](tanakh/04-bemidbar/19.md) | [Shofetim 11,1–33](tanakh/07-shofetim/11.md) | [Yochanan 3,10–21](brit-chadashah/04-yochanan/03.md); [Zsidók 9,13–14](brit-chadashah/19-ivrim/09.md) |
 | 40 | **Balak** (*Bálák*) | [Bemidbar 22,2–25,9](tanakh/04-bemidbar/22.md) | [Mikha 5,6–6,8](tanakh/20-mikhah/05.md) | [2Kefa 2,15–16](brit-chadashah/22-kefa-bet/02.md); [Chazon Yochanan 2,14](brit-chadashah/27-chazon/02.md) |
 | 41 | **Pinchas** (*Fineás*) | [Bemidbar 25,10–30,1](tanakh/04-bemidbar/25.md) | [1Melakhim 18,46–19,21](tanakh/10-melakhim-alef/18.md) | [Yochanan 2,13–22](brit-chadashah/04-yochanan/02.md) |
-| 42 | **Matot** (*Törzsek*) | [Bemidbar 30,2–32,42](tanakh/04-bemidbar/30.md) | [Jirmijahu 1,1–2,3](tanakh/13-jirmijahu/01.md) | [Mattitjáhú 5,33–37](brit-chadashah/01-mattitjahu/05.md); [Ya'akov 4,1–12](brit-chadashah/20-yaakov/04.md) |
-| 43 | **Masei** (*Vonulások*) | [Bemidbar 33,1–36,13](tanakh/04-bemidbar/33.md) | [Jirmijahu 2,4–28](tanakh/13-jirmijahu/02.md); [3,4](tanakh/13-jirmijahu/03.md) | [Ya'akov 4,1–12](brit-chadashah/20-yaakov/04.md) |
+| 42 | **Matot** (*Törzsek*) | [Bemidbar 30,2–32,42](tanakh/04-bemidbar/30.md) | [Jirmijahu 1,1–2,3](tanakh/13-jirmijahu/1.md) | [Mattitjáhú 5,33–37](brit-chadashah/01-mattitjahu/05.md); [Ya'akov 4,1–12](brit-chadashah/20-yaakov/04.md) |
+| 43 | **Masei** (*Vonulások*) | [Bemidbar 33,1–36,13](tanakh/04-bemidbar/33.md) | [Jirmijahu 2,4–28](tanakh/13-jirmijahu/2.md); [3,4](tanakh/13-jirmijahu/3.md) | [Ya'akov 4,1–12](brit-chadashah/20-yaakov/04.md) |
 
 ---
 

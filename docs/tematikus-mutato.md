@@ -17,7 +17,7 @@ Ez a tematikus mutató **A Bibliát Kutatom** szöveghű fordításának fő teo
 * **Nóé szövetsége (egyetemes megőrzés):** [Bereshit 9](tanakh/01-bereshit/09.md)
 * **Ábrahám szövetsége (ígéret, hit és körülmetélés):** [Bereshit 12](tanakh/01-bereshit/12.md), [Bereshit 15](tanakh/01-bereshit/15.md), [Bereshit 17](tanakh/01-bereshit/17.md), [Romiyim 4](brit-chadashah/06-romiyim/04.md), [Galatim 3](brit-chadashah/09-galatim/03.md)
 * **Sínai szövetség (Tóra és papság):** [Shemot 19](tanakh/02-shemot/19.md), [Shemot 20](tanakh/02-shemot/20.md), [Shemot 24](tanakh/02-shemot/24.md), [Devarim 29](tanakh/05-devarim/29.md)
-* **Dávid szövetsége (örök királyság):** [2Shmuel 7](tanakh/09-shmuel-bet/09.md), [Tehillim 89](tanakh/27-tehillim/89.md), [Lukas 1](brit-chadashah/03-lukas/01.md)
+* **Dávid szövetsége (örök királyság):** [2Shmuel 7](tanakh/09-shmuel-bet/07.md), [Tehillim 89](tanakh/27-tehillim/89.md), [Lukas 1](brit-chadashah/03-lukas/01.md)
 * **Az Új Szövetség (*Brit Chadashah*) ígérete és beteljesedése:** [Jirmijahu 31](tanakh/13-jirmijahu/31.md), [Jechezkel 36](tanakh/14-jechezkel/36.md), [Lukas 22](brit-chadashah/03-lukas/22.md), [Ivrim 8](brit-chadashah/19-ivrim/08.md)
 
 ---
