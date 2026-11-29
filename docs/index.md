@@ -96,6 +96,7 @@
   <li><strong><a href="brit-chadashah/16-timoteus-bet/01/">Iggeret Sheniyah el Timoteus (Timóteushoz írt második levél) (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/17-titus/01/">Iggeret el Titus (Tituszhoz írt levél) (1–3. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/18-filemon/01/">Iggeret el Filemon (Filemonhoz írt levél) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/19-ivrim/01/">Iggeret el ha-Ivrim (Zsidókhoz írt levél) (1. fejezet – folyamatban)</a>:</strong> Elindult.</li>
 </ul>
 
 </details>
