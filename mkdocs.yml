@@ -24,6 +24,7 @@ theme:
 nav:
   - Kezdőlap (Alapelvek): index.md
   - Olvasási útmutató: olvasasi-utmutato.md
+  - Parashot (Heti és ünnepi rend): parashot.md
   - Tanakh (Ószövetség):
     - Torah:
       - Bereshit / Genesis:
