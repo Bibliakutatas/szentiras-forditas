@@ -95,6 +95,7 @@
   <li><strong><a href="brit-chadashah/15-timoteus-alef/01/">Iggeret Rishonah el Timoteus (Timóteushoz írt első levél) (1–6. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/16-timoteus-bet/01/">Iggeret Sheniyah el Timoteus (Timóteushoz írt második levél) (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/17-titus/01/">Iggeret el Titus (Tituszhoz írt levél) (1–3. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/18-filemon/01/">Iggeret el Filemon (Filemonhoz írt levél) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
 </ul>
 
 </details>
