@@ -82,7 +82,7 @@
   <li><strong><a href="brit-chadashah/02-markus/01/">Markus (Márk) (1–16. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/03-lukas/01/">Lukas (Lukács) (1–24. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/04-yochanan/01/">Yochanan (János) (1–21. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="brit-chadashah/05-maasei-hashlichim/01/">Ma'asei HaShlichim (Apostolok cselekedetei) (1. fejezet – folyamatban)</a>:</strong> Elindult.</li>
+  <li><strong><a href="brit-chadashah/05-maasei-hashlichim/01/">Ma'asei HaShlichim (Apostolok cselekedetei) (1–22. fejezet – folyamatban)</a>:</strong> Folyamatban.</li>
 </ul>
 
 </details>
