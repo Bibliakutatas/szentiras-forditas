@@ -91,6 +91,7 @@
   <li><strong><a href="brit-chadashah/11-filipim/01/">Iggeret el ha-Filipim (Filippibeliekhez írt levél) (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/12-kolosim/01/">Iggeret el ha-Kolosim (Kolossébeliekhez írt levél) (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/13-tesalonikim-alef/01/">Iggeret Rishonah el ha-Tesalonikim (Thesszalonikabeliekhez írt első levél) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/14-tesalonikim-bet/01/">Iggeret Sheniyah el ha-Tesalonikim (Thesszalonikabeliekhez írt második levél) (1–3. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
 </ul>
 
 </details>
