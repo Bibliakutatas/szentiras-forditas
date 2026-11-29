@@ -103,6 +103,7 @@
   <li><strong><a href="brit-chadashah/23-yochanan-alef/01/">Iggeret Rishonah shel Yochanan (János első levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/24-yochanan-bet/01/">Iggeret Sheniyah shel Yochanan (János második levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/25-yochanan-gimel/01/">Iggeret Shlishit shel Yochanan (János harmadik levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/26-yehudah/01/">Iggeret Yehudah (Júdás levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
 </ul>
 
 </details>
