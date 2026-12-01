@@ -37,6 +37,7 @@ def build_lexicon():
     grk_idx = build_index(load_dict(GRK_CACHE), norm_grk)
     heb_pref = ("va", "ve", "vi", "ha", "he", "ho", "ba", "be", "bi", "la", "le", "li", "ma", "me", "mi", "u", "ki", "el")
     grk_stop = {"ho", "hē", "to", "ton", "tēn", "tou", "tēs", "tō", "tē", "hoi", "hai", "ta", "tous", "tas", "tōn", "tois", "tais", "kai", "de", "gar", "en", "eis", "ek", "apo", "pros", "dia", "kata", "meta", "peri", "epi", "hypo", "hoti", "hina", "alla", "ou", "ouk", "mē"}
+    grk_suf = ("sthenai", "omenous", "omenon", "omenoi", "ontes", "onton", "ousin", "etai", "ontai", "esthai", "ein", "sai", "nai", "os", "on", "ou", "oi", "as", "es", "is", "a", "e", "o", "n", "s")
 
     def match_heb(term):
         for cand in [term] + [p for p in re.split(r"[\s\-]+", term) if len(p) > 1]:
@@ -52,11 +53,12 @@ def build_lexicon():
         for cand in parts + [term]:
             n = norm_grk(cand)
             if n in grk_idx: return grk_idx[n]
-            for suf in ("sthenai", "omenous", "omenon", "omenoi", "ontes", "onton", "ousin", "ein", "sai", "nai", "os", "on", "ou", "oi", "as", "es", "is", "a", "e", "o", "n", "s"):
+            for suf in grk_suf:
                 if n.endswith(suf) and len(n) - len(suf) >= 3:
                     stem = n[:-len(suf)]
-                    for cand_s in (stem, stem + "o", stem + "omai", stem + "zo", stem + "ao", stem + "eo"):
-                        if cand_s in grk_idx: return grk_idx[cand_s]
+                    for end in ("", "o", "omai", "zo", "ao", "eo", "uo"):
+                        if stem + end in grk_idx:
+                            return grk_idx[stem + end]
         return None
 
     lexicon = defaultdict(lambda: {"c": 0, "t": Counter(), "r": [], "nt": 0, "ot": 0})
@@ -72,7 +74,7 @@ def build_lexicon():
                     vm = re.match(r"\*\*(\d+)\.\*\*", line.strip())
                     if not vm: continue
                     ref = f"{rel_no_ext}:{vm.group(1)}"
-                    for m in re.finditer(r"[\(\[]\*([^*]+)\*(?:[\)\]]|\s*[–—\-:])", line):
+                    for m in re.finditer(r"(?:[\(\[]|/\s*gör\.\s*)\*([^*]+)\*", line):
                         term = m.group(1).strip()
                         if len(term) <= 1 or len(term) > 35 or ":" in term or "=" in term or "LXX" in term: continue
                         words = [w for w in re.sub(r"\*\*|\(\*[^*]+\*\)|\[\*[^*]+\*\]|[^\w\sÁÉÍÓÖŐÚÜŰáéíóöőúüű\-]", " ", line[:m.start()]).split() if not w.isdigit()]
@@ -81,18 +83,34 @@ def build_lexicon():
                         if is_nt: lexicon[term]["nt"] += 1
                         else: lexicon[term]["ot"] += 1
                         if hu: lexicon[term]["t"][hu] += 1
-                        if len(lexicon[term]["r"]) < 15 and ref not in lexicon[term]["r"]: lexicon[term]["r"].append(ref)
+                        if ref not in lexicon[term]["r"]: lexicon[term]["r"].append(ref)
 
-    out_db, matched = {}, 0
-    for term, d in sorted(lexicon.items(), key=lambda x: x[1]["c"], reverse=True):
-        item = {"c": d["c"], "t": dict(d["t"].most_common(5)), "r": d["r"]}
+    strong_groups = defaultdict(lambda: {"c": 0, "t": Counter(), "r": []})
+    term_strong = {}
+    for term, d in lexicon.items():
         s = (match_grk(term) or match_heb(term)) if d["nt"] >= d["ot"] else (match_heb(term) or match_grk(term))
-        if s: item.update(s); matched += 1
+        if s:
+            term_strong[term] = s
+            g = strong_groups[s["s"]]
+            g["c"] += d["c"]
+            g["t"].update(d["t"])
+            for r in d["r"]:
+                if r not in g["r"]: g["r"].append(r)
+
+    out_db = {}
+    for term, d in sorted(lexicon.items(), key=lambda x: x[1]["c"], reverse=True):
+        s = term_strong.get(term)
+        if s:
+            g = strong_groups[s["s"]]
+            item = {"c": g["c"], "t": dict(g["t"].most_common(5)), "r": g["r"][:20]}
+            item.update(s)
+        else:
+            item = {"c": d["c"], "t": dict(d["t"].most_common(5)), "r": d["r"][:20]}
         out_db[term] = item
 
     with open(LEXICON_OUT, "w", encoding="utf-8") as out:
         json.dump(out_db, out, ensure_ascii=False, separators=(",", ":"))
-    print(f"Kész! {len(out_db)} kifejezés mentve, ebből {matched} összekötve Strong's kóddal (H + G)!")
+    print(f"Kész! {len(out_db)} kifejezés mentve, ebből {len(term_strong)} Strong-szótőbe vonva!")
 
 if __name__ == "__main__":
     build_lexicon()
