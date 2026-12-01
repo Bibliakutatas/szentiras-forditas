@@ -56,7 +56,7 @@ def build_lexicon():
             for suf in grk_suf:
                 if n.endswith(suf) and len(n) - len(suf) >= 3:
                     stem = n[:-len(suf)]
-                    for end in ("", "o", "omai", "zo", "ao", "eo", "uo"):
+                    for end in ("", "os", "on", "e", "a", "o", "omai", "zo", "ao", "eo", "uo"):
                         if stem + end in grk_idx:
                             return grk_idx[stem + end]
         return None
