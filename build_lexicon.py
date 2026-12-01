@@ -37,7 +37,7 @@ def build_lexicon():
     grk_idx = build_index(load_dict(GRK_CACHE), norm_grk)
     heb_pref = ("va", "ve", "vi", "ha", "he", "ho", "ba", "be", "bi", "la", "le", "li", "ma", "me", "mi", "u", "ki", "el")
     grk_stop = {"ho", "hē", "to", "ton", "tēn", "tou", "tēs", "tō", "tē", "hoi", "hai", "ta", "tous", "tas", "tōn", "tois", "tais", "kai", "de", "gar", "en", "eis", "ek", "apo", "pros", "dia", "kata", "meta", "peri", "epi", "hypo", "hoti", "hina", "alla", "ou", "ouk", "mē"}
-    grk_suf = ("sthenai", "omenous", "omenon", "omenoi", "ontes", "onton", "ousin", "etai", "ontai", "esthai", "ein", "sai", "nai", "os", "on", "ou", "oi", "as", "es", "is", "a", "e", "o", "n", "s")
+    grk_suf = ("stenai", "sthenai", "estai", "tentes", "teis", "omenous", "omenon", "omenoi", "ontes", "onton", "ousin", "etai", "ontai", "esthai", "ein", "sai", "nai", "os", "on", "ou", "oi", "as", "es", "is", "a", "e", "o", "n", "s")
 
     def match_heb(term):
         for cand in [term] + [p for p in re.split(r"[\s\-]+", term) if len(p) > 1]:
