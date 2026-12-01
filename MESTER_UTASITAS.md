@@ -19,3 +19,10 @@ Használd ezt a sablont minden új fejezet (Tanakh és Brit Chadashah) generál�
 - **Készültség:** Teljes Tanakh és Brit Chadashah kész, 0 találatos audit (audit.py).
 - **Lexikon:** Magyar Strong-definíciók (data/strongs_hu.json) + versre ugró (#v-vers) élő konkordancia aktív.
 - **Következő feladat:** Kliensoldali kereszthivatkozás-linkelő (pl. Devarim 6,16 -> #v-16) bekötése a docs/assets/stepbible.js-be.
+
+## 6. Tervezett bővítés – Második Szentély-kori iratok (Qumrán / LXX / Etióp)
+Külön főcsoportban (**Második Szentély-kori iratok**), kizárólag az alábbi 4 könyv lefordítása és szövegkritikai/Tóra-jogi apparátussal történő feldolgozása:
+1. **1 Henoch (Henoch első könyve):** Arámi qumráni töredékek (`4QEn`) + etióp szöveg, **Yehudah 1:14–15** és **2Kefa 2:4** kapcsolatokkal (jelezve a 37–71. fejezet qumráni hiányát).
+2. **Jubileumok könyve:** Héber qumráni kéziratok (`4QJub`) + etióp szöveg, Tóra-jogi (Szombat, ünnepek, szövetségi tisztaság) fókusszal.
+3. **Ben Sira (Sirák fia):** Héber qumráni (`2Q18`, `11QPsᵃ`), maszadai és kairói genizai szövegek + LXX, Tóra-bölcsességi és **Ya'akov** párhuzamokkal.
+4. **1 Makkabeusok:** Héber eredetire visszavezethető LXX szöveg, a **Chanuka** (**Yochanan 10:22**) és a Tóra-hű maradék történeti hátterével.
