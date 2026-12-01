@@ -33,7 +33,7 @@ def run_audit():
                 clean_line = re.sub(r"\[[^\]]+\]", "", clean_line)
                 clean_line = re.sub(r"Szuverén Úr|Úr, YHWH|légy úr|kemény úr|Úr Kaszdím|\*\*Úr\*\*", "", clean_line)
                 for bad_term, suggestion in glossary.items():
-                    if bad_term.strip() == "törvény" and any(x in line for x in ["dát", "chók", "choq", "mishpat", "eshdat", "jo'idenni"]):
+                    if bad_term.strip() == "törvény" and any(x in line for x in ["dát", "chók", "choq", "mishpat", "eshdat", "jo'idenni", "esh dat", "alé-hóq", "nomou metathesis"]):
                         continue
                     if re.search(r"\b" + re.escape(bad_term.strip()) + r"\b", clean_line):
                         vers_match = re.match(r"\*\*(\d+)\.\*\*", line.strip())
