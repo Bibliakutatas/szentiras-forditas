@@ -2,6 +2,7 @@
 export NO_MKDOCS_2_WARNING=1
 python3 audit.py
 python3 build_lexicon.py
+python3 build_llms.py
 git add -A
 git commit -m "Beta audit javitasok es szotar frissitese"
 git push
