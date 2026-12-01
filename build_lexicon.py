@@ -33,6 +33,7 @@ def build_index(db, norm_fn):
     return idx
 
 def build_lexicon():
+    hu_defs = json.load(open("data/strongs_hu.json", encoding="utf-8")) if os.path.exists("data/strongs_hu.json") else {}
     heb_idx = build_index(load_dict(HEB_CACHE), norm_heb)
     grk_idx = build_index(load_dict(GRK_CACHE), norm_grk)
     heb_pref = ("va", "ve", "vi", "ha", "he", "ho", "ba", "be", "bi", "la", "le", "li", "ma", "me", "mi", "u", "ki", "el")
