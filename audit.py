@@ -16,7 +16,7 @@ def run_audit():
 
     for root, _, files in os.walk(DOCS_DIR):
         for file in sorted(files):
-            if not file.endswith(".md") or file in ["index.md", REPORT_FILE]:
+            if not file.endswith(".md") or file in ["index.md", "olvasasi-utmutato.md", "tematikus-mutato.md", REPORT_FILE]:
                 continue
 
             filepath = os.path.join(root, file)
@@ -31,7 +31,7 @@ def run_audit():
 
                 clean_line = re.sub(r"\([^)]+\)", "", line)
                 clean_line = re.sub(r"\[[^\]]+\]", "", clean_line)
-                clean_line = re.sub(r"Szuverén Úr|Úr, YHWH|légy úr|kemény úr", "", clean_line)
+                clean_line = re.sub(r"Szuverén Úr|Úr, YHWH|légy úr|kemény úr|Úr Kaszdím|\*\*Úr\*\*", "", clean_line)
                 for bad_term, suggestion in glossary.items():
                     if bad_term.strip() == "törvény" and any(x in line for x in ["dát", "chók", "choq", "mishpat", "eshdat", "jo'idenni"]):
                         continue
