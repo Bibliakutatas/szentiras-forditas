@@ -56,9 +56,12 @@ def build_lexicon():
             for suf in grk_suf:
                 if n.endswith(suf) and len(n) - len(suf) >= 3:
                     stem = n[:-len(suf)]
-                    for end in ("", "os", "on", "e", "a", "o", "omai", "zo", "ao", "eo", "uo"):
-                        if stem + end in grk_idx:
-                            return grk_idx[stem + end]
+                    cands = [stem + end for end in ("os", "on", "e", "a", "", "zo", "omai", "ao", "eo", "uo")]
+                    if len(stem) >= 4:
+                        cands.extend([stem + "o", stem[:-1] + "azo", stem[:-1] + "izo", stem[:-1] + "o"])
+                    for k in cands:
+                        if k in grk_idx:
+                            return grk_idx[k]
         return None
 
     lexicon = defaultdict(lambda: {"c": 0, "t": Counter(), "r": [], "nt": 0, "ot": 0})
