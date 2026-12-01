@@ -72,7 +72,7 @@
             if (em.dataset.enhanced) return;
             const prev = em.previousSibling, next = em.nextSibling;
             const isParen = prev && next && prev.nodeType === 3 && next.nodeType === 3 &&
-                ((prev.textContent.trimEnd().endsWith('(') && /^[)\s–—\-:]/.test(next.textContent)) ||
+                ((/(?:\(|\[|gör\.)\s*$/.test(prev.textContent) && /^[)\s–—\-:]/.test(next.textContent)) ||
                  (prev.textContent.trimEnd().endsWith('[') && /^[\]\s–—\-:]/.test(next.textContent)));
             if (isParen) {
                 const term = em.textContent.trim();
