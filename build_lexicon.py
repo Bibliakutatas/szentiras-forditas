@@ -52,8 +52,11 @@ def build_lexicon():
         for cand in parts + [term]:
             n = norm_grk(cand)
             if n in grk_idx: return grk_idx[n]
-            if len(n) > 4 and n[:-1] in grk_idx: return grk_idx[n[:-1]]
-            if len(n) > 5 and n[:-2] in grk_idx: return grk_idx[n[:-2]]
+            for suf in ("sthenai", "omenous", "omenon", "omenoi", "ontes", "onton", "ousin", "ein", "sai", "nai", "os", "on", "ou", "oi", "as", "es", "is", "a", "e", "o", "n", "s"):
+                if n.endswith(suf) and len(n) - len(suf) >= 3:
+                    stem = n[:-len(suf)]
+                    for cand_s in (stem, stem + "o", stem + "omai", stem + "zo", stem + "ao", stem + "eo"):
+                        if cand_s in grk_idx: return grk_idx[cand_s]
         return None
 
     lexicon = defaultdict(lambda: {"c": 0, "t": Counter(), "r": [], "nt": 0, "ot": 0})
@@ -69,7 +72,7 @@ def build_lexicon():
                     vm = re.match(r"\*\*(\d+)\.\*\*", line.strip())
                     if not vm: continue
                     ref = f"{rel_no_ext}:{vm.group(1)}"
-                    for m in re.finditer(r"[\(\[]\*([^*]+)\*[\)\]]", line):
+                    for m in re.finditer(r"[\(\[]\*([^*]+)\*(?:[\)\]]|\s*[–—\-:])", line):
                         term = m.group(1).strip()
                         if len(term) <= 1 or len(term) > 35 or ":" in term or "=" in term or "LXX" in term: continue
                         words = [w for w in re.sub(r"\*\*|\(\*[^*]+\*\)|\[\*[^*]+\*\]|[^\w\sÁÉÍÓÖŐÚÜŰáéíóöőúüű\-]", " ", line[:m.start()]).split() if not w.isdigit()]
