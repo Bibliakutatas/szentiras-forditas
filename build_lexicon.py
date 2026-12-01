@@ -108,6 +108,7 @@ def build_lexicon():
             g = strong_groups[s["s"]]
             item = {"c": g["c"], "t": dict(g["t"].most_common(5)), "r": g["r"][:20]}
             item.update(s)
+            if s["s"] in hu_defs: item["d"] = hu_defs[s["s"]]
         else:
             item = {"c": d["c"], "t": dict(d["t"].most_common(5)), "r": d["r"][:20]}
         out_db[term] = item
