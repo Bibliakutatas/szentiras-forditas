@@ -53,7 +53,7 @@
             const refs = (entry.r || []).map(r => {
                 const [fullPath, v] = r.split(':');
                 const label = fullPath.replace(/^(tanakh|brit-chadashah)\/\d+-/, '').replace('/', ' ');
-                return `<a class="step-ref-link" href="${root}${fullPath}/">${label}:${v}</a>`;
+                return `<a class="step-ref-link" href="${root}${fullPath}/#v-${v}">${label}:${v}</a>`;
             }).join('');
 
             bodyEl.innerHTML = `<div class="step-badge">Előfordulás: ${entry.c}x</div>${def}<div class="step-section-title">Fordítási alakok</div><ul style="margin:4px 0 8px 18px;padding:0;">${tr || '<li>—</li>'}</ul><div class="step-section-title">Konkordancia</div><div class="step-refs">${refs}</div>`;
@@ -63,6 +63,26 @@
         const rect = targetEl.getBoundingClientRect();
         popup.style.top = Math.min(window.innerHeight - 280, Math.max(10, rect.bottom + 8)) + 'px';
         popup.style.left = Math.min(window.innerWidth - 355, Math.max(10, rect.left)) + 'px';
+    }
+
+
+    function scrollToVerse() {
+        const m = location.hash.match(/^#v-(\d+)$/);
+        if (!m) return;
+        const target = m[1] + '.';
+        const article = document.querySelector('.md-content__inner');
+        if (!article) return;
+        for (const p of article.querySelectorAll('p, li')) {
+            const strong = p.querySelector('strong');
+            if (strong && strong.textContent.trim() === target) {
+                p.id = 'v-' + m[1];
+                p.classList.remove('step-verse-highlight');
+                void p.offsetWidth;
+                p.classList.add('step-verse-highlight');
+                setTimeout(() => p.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+                break;
+            }
+        }
     }
 
     function enhance() {
@@ -85,6 +105,7 @@
         });
     }
 
-    document.addEventListener('DOMContentLoaded', enhance);
-    if (typeof document$ !== 'undefined') document$.subscribe(enhance);
+    document.addEventListener('DOMContentLoaded', () => { enhance(); scrollToVerse(); });
+    window.addEventListener('hashchange', scrollToVerse);
+    if (typeof document$ !== 'undefined') document$.subscribe(() => { enhance(); scrollToVerse(); });
 })();
