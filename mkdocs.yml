@@ -1294,3 +1294,4 @@ extra_css:
 
 extra_javascript:
   - assets/stepbible.js
+  - assets/xref.js
