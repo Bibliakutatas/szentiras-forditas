@@ -43,16 +43,17 @@
             titleEl.textContent = term;
             bodyEl.innerHTML = `<div>Szótári adat előkészítés alatt.</div>`;
         } else {
-            const heb = entry.h ? `<span style="font-size:1.25rem;font-style:normal;margin-right:6px;">${entry.h}</span>` : '';
+            const orig = entry.h ? `<span style="font-size:1.25rem;font-style:normal;margin-right:6px;">${entry.h}</span>` : '';
             const code = entry.s ? `<span style="font-size:0.75rem;font-style:normal;background:var(--md-primary-fg-color,#4051b5);color:#fff;padding:1px 6px;border-radius:4px;margin-left:6px;">${entry.s}</span>` : '';
-            titleEl.innerHTML = `${heb}${term}${code}`;
+            titleEl.innerHTML = `${orig}${term}${code}`;
 
-            const def = entry.d ? `<div style="font-size:0.8rem;margin-bottom:8px;padding:6px 8px;background:var(--md-code-bg-color,#f5f5f5);border-radius:4px;"><strong>Strong gyök:</strong> ${entry.d}</div>` : '';
+            const def = entry.d ? `<div style="font-size:0.8rem;margin-bottom:8px;padding:6px 8px;background:var(--md-code-bg-color,#f5f5f5);border-radius:4px;"><strong>Strong (${entry.s || 'gyök'}):</strong> ${entry.d}</div>` : '';
             const tr = Object.entries(entry.t || {}).map(([hu, c]) => `<li><strong>${hu}</strong> (${c}x)</li>`).join('');
             const root = getSiteRoot();
             const refs = (entry.r || []).map(r => {
-                const [p, v] = r.split(':');
-                return `<a class="step-ref-link" href="${root}tanakh/${p}/">${p.replace(/^\d+-/, '').replace('/', ' ')}:${v}</a>`;
+                const [fullPath, v] = r.split(':');
+                const label = fullPath.replace(/^(tanakh|brit-chadashah)\/\d+-/, '').replace('/', ' ');
+                return `<a class="step-ref-link" href="${root}${fullPath}/">${label}:${v}</a>`;
             }).join('');
 
             bodyEl.innerHTML = `<div class="step-badge">Előfordulás: ${entry.c}x</div>${def}<div class="step-section-title">Fordítási alakok</div><ul style="margin:4px 0 8px 18px;padding:0;">${tr || '<li>—</li>'}</ul><div class="step-section-title">Konkordancia</div><div class="step-refs">${refs}</div>`;
@@ -70,7 +71,10 @@
         article.querySelectorAll('p em, li em').forEach(em => {
             if (em.dataset.enhanced) return;
             const prev = em.previousSibling, next = em.nextSibling;
-            if (prev && next && prev.nodeType === 3 && next.nodeType === 3 && prev.textContent.endsWith('(') && next.textContent.startsWith(')')) {
+            const isParen = prev && next && prev.nodeType === 3 && next.nodeType === 3 &&
+                ((prev.textContent.endsWith('(') && next.textContent.startsWith(')')) ||
+                 (prev.textContent.endsWith('[') && next.textContent.startsWith(']')));
+            if (isParen) {
                 const term = em.textContent.trim();
                 if (term.length > 1 && term.length <= 35 && !term.includes(':')) {
                     em.dataset.enhanced = '1';

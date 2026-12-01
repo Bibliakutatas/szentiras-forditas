@@ -3,73 +3,93 @@ from collections import defaultdict, Counter
 
 DOCS_DIR = "docs"
 LEXICON_OUT = "docs/assets/lexicon.json"
-STRONGS_CACHE = "data/strongs-hebrew-dictionary.js"
+HEB_CACHE = "data/strongs-hebrew-dictionary.js"
+GRK_CACHE = "data/strongs-greek-dictionary.js"
 
-def load_strongs():
-    with open(STRONGS_CACHE, "r", encoding="utf-8") as f:
+def load_dict(path):
+    with open(path, "r", encoding="utf-8") as f:
         raw = f.read()
-    start = raw.find("{")
-    end = raw.rfind("}") + 1
-    return json.loads(raw[start:end])
+    return json.loads(raw[raw.find("{"):raw.rfind("}") + 1])
 
-def norm_phon(text):
+def norm_heb(text):
     t = "".join(c for c in unicodedata.normalize("NFD", text.lower().strip()) if unicodedata.category(c) != "Mn")
     t = t.replace("sz", "s").replace("cs", "ch").replace("kh", "k").replace("ch", "h").replace("tz", "ts").replace("c", "ts").replace("j", "y").replace("v", "w")
     return re.sub(r"[^a-z]", "", t)
 
-def build_lexicon():
-    strongs_db = load_strongs()
-    lookup = {}
-    for code, entry in strongs_db.items():
-        defn = entry.get("strongs_def", "").strip()
-        info = {"s": code, "h": entry.get("lemma", ""), "d": defn[:107] + "..." if len(defn) > 110 else defn}
-        for v in [entry.get("xlit", ""), entry.get("pron", "")]:
-            n = norm_phon(v)
-            if n and n not in lookup:
-                lookup[n] = info
+def norm_grk(text):
+    t = "".join(c for c in unicodedata.normalize("NFD", text.lower().strip()) if unicodedata.category(c) != "Mn")
+    t = t.replace("ē", "e").replace("ō", "o").replace("ph", "f").replace("ch", "h").replace("th", "t").replace("ps", "p").replace("y", "u")
+    return re.sub(r"[^a-z]", "", t)
 
-    prefixes = ("va", "ve", "vi", "ha", "he", "ho", "ba", "be", "bi", "la", "le", "li", "ma", "me", "mi", "u", "ki", "el")
-    def match_strong(heb):
-        for cand in [heb] + [p for p in re.split(r"[\s\-]+", heb) if len(p) > 1]:
-            n = norm_phon(cand)
-            if n in lookup: return lookup[n]
-            for pref in prefixes:
-                if n.startswith(pref) and len(n) - len(pref) >= 3 and n[len(pref):] in lookup:
-                    return lookup[n[len(pref):]]
+def build_index(db, norm_fn):
+    idx = {}
+    for code, entry in db.items():
+        defn = (entry.get("strongs_def") or entry.get("kjv_def") or "").strip()
+        info = {"s": code, "h": entry.get("lemma", ""), "d": defn[:117] + "..." if len(defn) > 120 else defn}
+        for v in [entry.get("xlit", ""), entry.get("translit", ""), entry.get("pron", "")]:
+            n = norm_fn(v)
+            if n and n not in idx:
+                idx[n] = info
+    return idx
+
+def build_lexicon():
+    heb_idx = build_index(load_dict(HEB_CACHE), norm_heb)
+    grk_idx = build_index(load_dict(GRK_CACHE), norm_grk)
+    heb_pref = ("va", "ve", "vi", "ha", "he", "ho", "ba", "be", "bi", "la", "le", "li", "ma", "me", "mi", "u", "ki", "el")
+    grk_stop = {"ho", "hē", "to", "ton", "tēn", "tou", "tēs", "tō", "tē", "hoi", "hai", "ta", "tous", "tas", "tōn", "tois", "tais", "kai", "de", "gar", "en", "eis", "ek", "apo", "pros", "dia", "kata", "meta", "peri", "epi", "hypo", "hoti", "hina", "alla", "ou", "ouk", "mē"}
+
+    def match_heb(term):
+        for cand in [term] + [p for p in re.split(r"[\s\-]+", term) if len(p) > 1]:
+            n = norm_heb(cand)
+            if n in heb_idx: return heb_idx[n]
+            for pref in heb_pref:
+                if n.startswith(pref) and len(n) - len(pref) >= 3 and n[len(pref):] in heb_idx:
+                    return heb_idx[n[len(pref):]]
         return None
 
-    lexicon = defaultdict(lambda: {"c": 0, "t": Counter(), "r": []})
+    def match_grk(term):
+        parts = [p for p in re.split(r"[\s\-]+", term) if len(p) > 1 and p.lower() not in grk_stop]
+        for cand in parts + [term]:
+            n = norm_grk(cand)
+            if n in grk_idx: return grk_idx[n]
+            if len(n) > 4 and n[:-1] in grk_idx: return grk_idx[n[:-1]]
+            if len(n) > 5 and n[:-2] in grk_idx: return grk_idx[n[:-2]]
+        return None
+
+    lexicon = defaultdict(lambda: {"c": 0, "t": Counter(), "r": [], "nt": 0, "ot": 0})
     for root, _, files in os.walk(DOCS_DIR):
         for file in sorted(files):
-            if not file.endswith(".md") or file in ["index.md", "audit_riport.md", "kontextus_riport.md"]: continue
+            if not file.endswith(".md") or file in ["index.md", "audit_riport.md", "kontextus_riport.md", "olvasasi-utmutato.md", "tematikus-mutato.md"]: continue
             filepath = os.path.join(root, file)
-            parts = os.path.relpath(filepath, DOCS_DIR).replace(".md", "").split(os.sep)
-            book_chap = f"{parts[-2]}/{parts[-1]}" if len(parts) >= 2 else parts[0]
+            rel_no_ext = os.path.relpath(filepath, DOCS_DIR).replace(".md", "").replace(os.sep, "/")
+            is_nt = rel_no_ext.startswith("brit-chadashah/")
             with open(filepath, "r", encoding="utf-8") as f:
                 for line in f:
                     if line.startswith("### Szövegkritikai"): break
                     vm = re.match(r"\*\*(\d+)\.\*\*", line.strip())
                     if not vm: continue
-                    ref = f"{book_chap}:{vm.group(1)}"
-                    for m in re.finditer(r"\(\*([^*]+)\*\)", line):
-                        heb = m.group(1).strip()
-                        if len(heb) <= 1 or len(heb) > 35 or ":" in heb or "=" in heb or "LXX" in heb: continue
-                        words = [w for w in re.sub(r"\*\*|\(\*[^*]+\*\)|[^\w\sÁÉÍÓÖŐÚÜŰáéíóöőúüű\-]", " ", line[:m.start()]).split() if not w.isdigit()]
+                    ref = f"{rel_no_ext}:{vm.group(1)}"
+                    for m in re.finditer(r"[\(\[]\*([^*]+)\*[\)\]]", line):
+                        term = m.group(1).strip()
+                        if len(term) <= 1 or len(term) > 35 or ":" in term or "=" in term or "LXX" in term: continue
+                        words = [w for w in re.sub(r"\*\*|\(\*[^*]+\*\)|\[\*[^*]+\*\]|[^\w\sÁÉÍÓÖŐÚÜŰáéíóöőúüű\-]", " ", line[:m.start()]).split() if not w.isdigit()]
                         hu = " ".join(words[-2:]) if len(words) >= 2 else (words[-1] if words else "")
-                        lexicon[heb]["c"] += 1
-                        if hu: lexicon[heb]["t"][hu] += 1
-                        if len(lexicon[heb]["r"]) < 15 and ref not in lexicon[heb]["r"]: lexicon[heb]["r"].append(ref)
+                        lexicon[term]["c"] += 1
+                        if is_nt: lexicon[term]["nt"] += 1
+                        else: lexicon[term]["ot"] += 1
+                        if hu: lexicon[term]["t"][hu] += 1
+                        if len(lexicon[term]["r"]) < 15 and ref not in lexicon[term]["r"]: lexicon[term]["r"].append(ref)
 
     out_db, matched = {}, 0
-    for heb, d in sorted(lexicon.items(), key=lambda x: x[1]["c"], reverse=True):
+    for term, d in sorted(lexicon.items(), key=lambda x: x[1]["c"], reverse=True):
         item = {"c": d["c"], "t": dict(d["t"].most_common(5)), "r": d["r"]}
-        s = match_strong(heb)
+        s = (match_grk(term) or match_heb(term)) if d["nt"] >= d["ot"] else (match_heb(term) or match_grk(term))
         if s: item.update(s); matched += 1
-        out_db[heb] = item
+        out_db[term] = item
 
     with open(LEXICON_OUT, "w", encoding="utf-8") as out:
-        json.dump(out_db, out, ensure_ascii=False, separators=(',', ':'))
-    print(f"Kész! {len(out_db)} kifejezés mentve, ebből {matched} összekötve Strong's kóddal!")
+        json.dump(out_db, out, ensure_ascii=False, separators=(",", ":"))
+    print(f"Kész! {len(out_db)} kifejezés mentve, ebből {matched} összekötve Strong's kóddal (H + G)!")
 
 if __name__ == "__main__":
     build_lexicon()
