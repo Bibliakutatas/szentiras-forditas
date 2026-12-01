@@ -14,3 +14,8 @@ Használd ezt a sablont minden új fejezet (Tanakh és Brit Chadashah) generál�
    - Versek: `**1.** Magyar szöveg (*héber átírás*)...`
    - A `(*héber átírás*)` zárójelben csak maga a szó álljon (max. 35 karakter, `:` és `=` nélkül). A szövegkritikai eltérések `[LXX: ...]` vagy `[Ketiv: ..., Qere: ...]` formában szerepeljenek.
 4. **Fejezetvégi blokk:** `### Szövegkritikai, teológiai és jogi elemzés` (Tóra-jogi kapcsolatok, szóelemzés, MT/LXX/Qumrán jegyzetek).
+
+## 5. Aktuális állapot és következő lépés (2026.12.01.)
+- **Készültség:** Teljes Tanakh és Brit Chadashah kész, 0 találatos audit (audit.py).
+- **Lexikon:** Magyar Strong-definíciók (data/strongs_hu.json) + versre ugró (#v-vers) élő konkordancia aktív.
+- **Következő feladat:** Kliensoldali kereszthivatkozás-linkelő (pl. Devarim 6,16 -> #v-16) bekötése a docs/assets/stepbible.js-be.
