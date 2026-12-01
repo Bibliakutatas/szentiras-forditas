@@ -3,7 +3,7 @@
   const root = r ? r.src.replace(/assets\/xref\.js.*$/, "") : "/szentiras-forditas/";
   const books = await fetch(root + "assets/books.json").then(x => x.json()).catch(() => ({}));
   const alias = {"ámós":"amos","amos":"amos","mishlé":"mishle","mishle":"mishle","joel":"joel","1korinthus":"korintimalef","2korinthus":"korintimbet","1korintim":"korintimalef","2korintim":"korintimbet","2shmuel":"shmuelbet","1shmuel":"shmuelalef","1melakhim":"melakhimalef","2melakhim":"melakhimbet","ézsaiás":"jeshajahu","zsolt":"tehillim","zsoltárok":"tehillim","máté":"mattitjahu","márk":"markus","lukács":"lukas","jános":"yochanan","róma":"romiyim","zsid":"ivrim","jakab":"yaakov","1péter":"kefaalef","2péter":"kefabet","jelenések":"chazon"};
-  const norm = s => s.toLowerCase().replace(/[^a-z0-9áéíóöőúüű]/g, "");
+  const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
   function run(){
     const el = document.querySelector(".md-content__inner");
     if(!el) return;
