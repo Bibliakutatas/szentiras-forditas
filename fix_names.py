@@ -1,55 +1,29 @@
-import os
 import re
+from pathlib import Path
 
-DOCS_DIR = "docs"
+DOCS_DIR = Path("docs")
+EXCLUDE = {"olvasasi-utmutato.md", "index.md", "tematikus-mutato.md"}
 
-# Sorrend fontos: hosszabb / ragozott előtagok előre
 REPLACEMENTS = [
-    (r"\bEgyiptom", "Micrayim"),
-    (r"\bDávid", "David"),
-    (r"\bSalamon", "Shlomoh"),
-    (r"\bMózes", "Moshe"),
-    (r"\bÁbrahám", "Avraham"),
+    (re.compile(r"\b([A-Za-zÁÉÍÓÖŐÚÜŰáéíóöőúüű'-]+)\s*\(\s*\*?\s*\1\s*\*?\s*\)", re.IGNORECASE), r"\1"),
+    (re.compile(r"\bMattityahu\b"), "Mattitjáhú"),
+    (re.compile(r"(?<!\[)\bJézus\b(?!\])"), "Yehoshua"),
+    (re.compile(r"(?<!\[)\bMózes\b(?!\])"), "Moshe"),
+    (re.compile(r"(?<!\[)\bÁbrahám\b(?!\])"), "Avraham"),
+    (re.compile(r"(?<!\[)\bIzráel\b(?!\])"), "Yisrael"),
+    (re.compile(r"\b([12])\s*Korinthus\b"), r"\1Korintim"),
 ]
 
-def fix_files():
-    modified_files = 0
-    total_changes = 0
+changed_files = 0
+for md_file in sorted(DOCS_DIR.rglob("*.md")):
+    if md_file.name in EXCLUDE:
+        continue
+    original = md_file.read_text(encoding="utf-8")
+    updated = original
+    for pattern, repl in REPLACEMENTS:
+        updated = pattern.sub(repl, updated)
+    if updated != original:
+        md_file.write_text(updated, encoding="utf-8")
+        changed_files += 1
 
-    for root, _, files in os.walk(DOCS_DIR):
-        for file in sorted(files):
-            if not file.endswith(".md") or file in ["index.md", "audit_riport.md"]:
-                continue
-
-            filepath = os.path.join(root, file)
-            with open(filepath, "r", encoding="utf-8") as f:
-                lines = f.readlines()
-
-            new_lines = []
-            in_notes = False
-            file_changed = False
-
-            for line in lines:
-                if line.startswith("### Szövegkritikai"):
-                    in_notes = True
-
-                if not in_notes and line.strip().startswith("**"):
-                    updated_line = line
-                    for pattern, replacement in REPLACEMENTS:
-                        updated_line, count = re.subn(pattern, replacement, updated_line)
-                        if count > 0:
-                            total_changes += count
-                            file_changed = True
-                    new_lines.append(updated_line)
-                else:
-                    new_lines.append(line)
-
-            if file_changed:
-                with open(filepath, "w", encoding="utf-8") as f:
-                    f.writelines(new_lines)
-                modified_files += 1
-
-    print(f"Kész! {modified_files} fájlban összesen {total_changes} név lecserélve.")
-
-if __name__ == "__main__":
-    fix_files()
+print(f"Frissített fájlok száma: {changed_files}")

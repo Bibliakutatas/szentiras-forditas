@@ -1,4 +1,5 @@
 #!/bin/bash
+python3 fix_names.py
 export NO_MKDOCS_2_WARNING=1
 python3 audit.py
 python3 build_lexicon.py

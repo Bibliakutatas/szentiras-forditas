@@ -1,0 +1,73 @@
+[Eltérő igealak (egyék)] docs/brit-chadashah/02-markus/11.md:29 -> egyék
+[Eltérő igealak (egyék)] docs/brit-chadashah/03-lukas/07.md:73 -> egyék
+[Eltérő igealak (egyék)] docs/brit-chadashah/03-lukas/14.md:3 -> egyék
+[Kevert névátírás] docs/brit-chadashah/05-maasei-hashlichim/18.md:62 -> Korinthus
+[Kevert névátírás] docs/brit-chadashah/06-romiyim/16.md:64 -> Korinthus
+[Eltérő igealak (egyék)] docs/brit-chadashah/07-korintim-alef/11.md:57 -> egyék
+[Eltérő igealak (egyék)] docs/brit-chadashah/07-korintim-alef/11.md:69 -> egyék
+[Kevert névátírás] docs/brit-chadashah/07-korintim-alef/13.md:39 -> Korinthus
+[Kevert névátírás] docs/brit-chadashah/08-korintim-bet/08.md:55 -> Korinthus
+[Eltérő igealak (egyék)] docs/brit-chadashah/14-tesalonikim-bet/03.md:21 -> egyék
+[Eltérő igealak (egyék)] docs/brit-chadashah/14-tesalonikim-bet/03.md:25 -> egyék
+[Eltérő igealak (egyék)] docs/brit-chadashah/14-tesalonikim-bet/03.md:42 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/01-bereshit/03.md:45 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/01-bereshit/24.md:67 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/01-bereshit/27.md:21 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/01-bereshit/27.md:64 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/02.md:41 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/12.md:17 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/12.md:17 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/12.md:91 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/12.md:93 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/21.md:57 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/29.md:67 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/29.md:67 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/02-shemot/29.md:69 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/06.md:19 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/06.md:19 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/06.md:33 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/06.md:39 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/07.md:13 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/07.md:31 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/07.md:33 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/07.md:39 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/08.md:63 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/11.md:27 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/11.md:83 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/17.md:25 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/17.md:25 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/19.md:13 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/19.md:47 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/22.md:9 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/22.md:13 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/22.md:17 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/22.md:21 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/22.md:21 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/22.md:27 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/22.md:61 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/24.md:19 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/04-bemidbar/06.md:7 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/04-bemidbar/06.md:9 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/04-bemidbar/09.md:23 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/05-devarim/18.md:3 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/07-shofetim/13.md:29 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/07-shofetim/13.md:29 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/09-shmuel-bet/13.md:23 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/11-melakhim-bet/18.md:63 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/12-jeshajahu/36.md:33 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/13-jirmijahu/7.md:82 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/14-jechezkel/44.md:7 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/14-jechezkel/44.md:59 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/14-jechezkel/45.md:43 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/25-zekharjah/11.md:19 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/25-zekharjah/11.md:43 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/27-tehillim/100.md:18 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/27-tehillim/27.md:5 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/32-qohelet/02.md:49 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/32-qohelet/05.md:37 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/32-qohelet/06.md:5 -> egyék
+[Eltérő igealak (egyék)] docs/tanakh/36-nechemjah/09.md:73 -> egyék
+[Duplázott szó zárójelben] docs/tanakh/38-2divre-hajamim/24.md:72 -> Yehoshua (Yehoshua)
+[Kevert névátírás] docs/tematikus-mutato.md:18 -> Ábrahám
+[Kevert névátírás] docs/tematikus-mutato.md:41 -> Izráel
+[Kevert névátírás] docs/tematikus-mutato.md:43 -> Izráel
