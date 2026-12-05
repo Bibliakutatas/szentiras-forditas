@@ -3,8 +3,8 @@
 Üdvözlünk **A Bibliát Kutatom** nyers, szövegkritikai Bibliafordításának hivatalos felületén!
 
 ## Fordítási alapelvek
-* **Eredeti nyelvi hűség:** Az Ószövetség (Tanakh) a héber **Maszoréta Szöveg (MT)** és a görög **Septuaginta (LXX)** összevetése alapján, az Újszövetség pedig a görög kéziratos hagyomány és a héber gondolkodásmód tükrében készül.
-* **Szent Nevek megőrzése:** A Teremtő szent nevét (**YHWH** – *Jahuah / Jahve*), valamint a bibliai szereplők és helyszínek eredeti héber neveit (**Yehoshua**, **Moshe**, **Avraham**, **Yisrael**, **Micrayim**) változatlanul hagyjuk, hogy ne vesszen el a szöveg eredeti jelentésrétege.
+* **Eredeti nyelvi hűség:** Az Ószövetség (Tanakh) a héber **Maszoréta Szöveg (MT)** és a görög **Septuaginta (LXX)** összevetése alapján készül. Az Újszövetség (Brit Chadashah) főszövege a legrégebbi **alexandriai görög kézirati hagyományt (NA28 / UBS5 – pl. *Sinaiticus, Vaticanus*)** követi, míg a későbbi **bizánci többségi szöveg / Textus Receptus** érdemi többleteit szögletes zárójelben `[...]` és a fejezetvégi jegyzetekben tüntetjük fel.
+* **Szent Nevek megőrzése:** A Teremtő szent nevét (**YHWH** – *Yahweh / Jahve*), valamint a bibliai szereplők és helyszínek eredeti héber neveit (**Yehoshua**, **Moshe**, **Avraham**, **Yisrael**, **Micrayim**) változatlanul hagyjuk, hogy ne vesszen el a szöveg eredeti jelentésrétege.
 * **Szövegkritikai jegyzetek:** Minden fejezet végén nyers, teológiai és jogi elemzés segíti a mélyebb megértést.
 
 ## Elkészült könyvek (A teljes Tanakh elkészült – folytatás a Brit Chadashah könyveivel)

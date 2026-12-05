@@ -41,7 +41,9 @@ A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, 
 
 ## 3. A jelölések és a fejezetvégi elemzések használata
 
-* **Zárójeles eredeti kifejezések `(*...*)`:** A kulcsfontosságú teológiai és jogi szavak mellett zárójelben megtalálható az eredeti görög vagy héber–arámi kifejezés, valamint a kapcsolódó **Tanakh**-helyek.
+* **Kéziratos szavak vs. héber háttérfogalmak `(*...*)`:** 
+  * A Tanakh szövegében a zárójelben dőlten álló kifejezések közvetlenül a héber **Maszoréta Szöveg** szavait adják vissza.
+  * A Brit Chadashah szövegében a tényleges görög kéziratos szavak (pl. *chitōna*, *skēnas*) vizuálisan elkülönülnek a fordító által rekonstruált héber–arámi fogalmi háttértől, amelyet minden esetben a `héb.` vagy `arám.` jelölés vezet be (pl. *treis skēnas* / héb. *sukkot*).
 * **Szögletes zárójelek `[...]`:** A legrégebbi papiruszok és kódexek (pl. *P⁴⁵, P⁴⁶, P⁴⁷, P⁶⁶, P⁷², Codex Sinaiticus, Codex Vaticanus, Codex Alexandrinus*) és a későbbi bizánci kéziratok közötti eltéréseket jelzik.
 * **Szövegkritikai, teológiai és jogi elemzés:** Minden fejezet végén rövid összefoglaló világítja meg az adott szakasz Tóra-hátterét, a zsidó szokásokat és a legfontosabb kéziratos variánsokat.
 
@@ -61,8 +63,8 @@ A bibliai év hónapjai a holdciklust követik, és minden hónap eleje az **Új
 | **7. hónap (Tisri) 10.** | **Yom Kippur** (יוֹם כִּפֻּרִים – Engesztelés napja) | Vayikra 16; 23,26–32 | Böjt, bűnvallás (*Viddui*) és főpapi engesztelés; a **Messiás** mennyei főpapi szolgálata (Zsidók 9,11–12). |
 | **7. hónap (Tisri) 15–21.** | **Sukkot** (סֻכּוֹת – Sátoros ünnep) | Vayikra 23,33–43; Zekharjah 14,16 | Az **Elohim** gondviselésére való emlékezés; az öröm ünnepe és a messiási királyság előképe (Jelenések 7,9–17). |
 | **7. hónap (Tisri) 22.** | **Shmini Atzeret / Simchat Torah** | Vayikra 23,36; Bemidbar 29,35 | Nyolcadik napi ünnepi gyülekezés és az éves **Tóra**-olvasási ciklus befejezése és újrakezdése. |
-| **9. hónap (Kiszlév) 25.** | **Chanukah** (חֲנֻכָּה – Templomszentelés) | 1Makkabeusok 4,52–59; Yochanan 10,22 | A jeruzsálemi Templom megtisztítása és a világosság győzelme. |
-| **12. hónap (Ádár) 14–15.** | **Purim** (פּוּרִים – Sorsvetés ünnepe) | Eszter 9,20–32 | Izráel népének csodás megmenekülése Hámán pusztító tervétől. |
+| **9. hónap (Kiszlév) 25.** | **Chanukah** (חֲנֻכָּה – Templomszentelés) | Yochanan 10,22 *(történelmi forrás: 1Makkabeusok 4,52–59)* | A jeruzsálemi Templom megtisztítása és a világosság győzelme. |
+| **12. hónap (Ádár) 14–15.** | **Purim** (פּוּרִים – Sorsvetés ünnepe) | Eszter 9,20–32 | **Yisrael** népének csodás megmenekülése Hámán pusztító tervétől. |
 
 ---
 
