@@ -41,6 +41,7 @@ A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, 
 
 ## 3. A jelölések és a fejezetvégi elemzések használata
 
+* **Olvas / Tanul mód kapcsoló:** Minden fejezet jobb felső sarkában egyetlen kattintással válthatsz a folyamatos olvasást segítő **Olvas mód** (amely elrejti a szövegközi zárójeles eredeti kifejezéseket és kéziratos variánsokat) és a részletes **Tanul mód** között.
 * **Kéziratos szavak vs. héber háttérfogalmak `(*...*)`:** 
   * A Tanakh szövegében a zárójelben dőlten álló kifejezések közvetlenül a héber **Maszoréta Szöveg** szavait adják vissza.
   * A Brit Chadashah szövegében a tényleges görög kéziratos szavak (pl. *chitōna*, *skēnas*) vizuálisan elkülönülnek a fordító által rekonstruált héber–arámi fogalmi háttértől, amelyet minden esetben a `héb.` vagy `arám.` jelölés vezet be (pl. *treis skēnas* / héb. *sukkot*).
