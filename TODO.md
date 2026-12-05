@@ -7,14 +7,14 @@
 - [x] **Jelölésrendszer pontosítása (`docs/olvasasi-utmutato.md`):** A 3. pontban vizuálisan/szövegesen különválasztani a tényleges görög kéziratos szavakat (pl. *chitōna*) a fordító által rekonstruált héber háttérfogalmaktól (pl. *ketonet* / *tallit*).
 
 ## 2. Konkrét fejezetek szövegkritikai és jogi finomítása
-- [ ] **Mattitjáhú (Máté) 5,32:** A *porneia* mellé írt *zenut* pontosítása *ervat davar* (`Devarim 24,1`) vagy *ni'uf* (házasságtörés) kifejezésre.
-- [ ] **Chazon Yochanan (Jelenések) 13,18:** A *Neron Kesar* (666/616) gematria jegyzetben egy fél mondattal tisztázni, hogy ez csak történeti előkép (típus), nem pedig preterista végleges beteljesedés.
-- [ ] **Iggeret el ha-Romiyim (Róma) 7:**
-  - [ ] **2. vers:** A `Bemidbar 5` és `Devarim 24` hivatkozások cseréje/kiegészítése a férj halála utáni jogi státuszról szóló helyekkel (`Devarim 25,5–10`; `Vayikra 21,14`; `Bemidbar 30,10`).
-  - [ ] **22. vers:** A jegyzetben kiemelni, hogy Pál *synēdomai* kifejezése a héber Maszoréta szöveg (*chefco* / *esta'asa*, `Tehillim 1,2`; `119,16`) visszhangja, nem a görög LXX-é.
-- [ ] **Vayikra (Leviticus) 11:**
-  - [ ] **13. vers:** A „ne egyék meg őket” igealak egységesítése „ne egyétek meg őket” alakra.
-  - [ ] **18. és 30. vers:** Jegyzetben megemlíteni, hogy a *tinshemet* szó kétszer fordul elő a fejezetben (egyszer madárként, egyszer földi élőlényként).
+- [x] **Mattitjáhú (Máté) 5,32:** A *porneia* mellé írt *zenut* pontosítása *ervat davar* (`Devarim 24,1`) vagy *ni'uf* (házasságtörés) kifejezésre.
+- [x] **Chazon Yochanan (Jelenések) 13,18:** A *Neron Kesar* (666/616) gematria jegyzetben egy fél mondattal tisztázni, hogy ez csak történeti előkép (típus), nem pedig preterista végleges beteljesedés.
+- [x] **Iggeret el ha-Romiyim (Róma) 7:**
+  - [x] **2. vers:** A `Bemidbar 5` és `Devarim 24` hivatkozások cseréje/kiegészítése a férj halála utáni jogi státuszról szóló helyekkel (`Devarim 25,5–10`; `Vayikra 21,14`; `Bemidbar 30,10`).
+  - [x] **22. vers:** A jegyzetben kiemelni, hogy Pál *synēdomai* kifejezése a héber Maszoréta szöveg (*chefco* / *esta'asa*, `Tehillim 1,2`; `119,16`) visszhangja, nem a görög LXX-é.
+- [x] **Vayikra (Leviticus) 11:**
+  - [x] **13. vers:** A „ne egyék meg őket” igealak egységesítése „ne egyétek meg őket” alakra.
+  - [x] **18. és 30. vers:** Jegyzetben megemlíteni, hogy a *tinshemet* szó kétszer fordul elő a fejezetben (egyszer madárként, egyszer földi élőlényként).
 - [x] **Markus (Márk) 9,10:** Elütés javítása: „fel támadni a halottak közül” -> „feltámadni a halottak közül”.
 
 ## 3. Korpuszszintű egységesítés (Python / Regex audit)
