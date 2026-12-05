@@ -23,5 +23,5 @@
 - [x] **Átírási konvenciók egységesítése:** Egységes vonal rögzítése a magyar fonetikus (Johánán, Jechezkel) és az angolszász (Yochanan, Chavakkuk) írásmód között a teljes repóban.
 
 ## 4. Technikai fejlesztések és jövőbeli bővítés (`MESTER_UTASITAS.md`)
-- [ ] **Kliensoldali kereszthivatkozás-linkelő:** Bekötése a `docs/assets/stepbible.js`-be (pl. `Devarim 6,16` -> `#v-16`).
+- [x] **Kereszthivatkozás-linkelő (`linkify_md.py`) + Olvas/Tanul mód kapcsoló (`reading-mode.js`):** Build-szintű relatív Markdown linkek a teljes repóban, valamint egykattintásos Olvas/Tanul nézetváltó.
 - [ ] **Második Szentély-kori iratok (külön főcsoportban):** 1 Henoch, Jubileumok könyve, Ben Sira, 1 Makkabeusok.
