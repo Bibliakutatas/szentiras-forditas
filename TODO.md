@@ -18,9 +18,9 @@
 - [x] **Markus (Márk) 9,10:** Elütés javítása: „fel támadni a halottak közül” -> „feltámadni a halottak közül”.
 
 ## 3. Korpuszszintű egységesítés (Python / Regex audit)
-- [ ] **Ragozott magyar nevek ellenőrzése:** A toldalékos alakok (Mózesnek, Izráelt, Jézust stb.) kiszűrése és javítása.
-- [ ] **Zárójeles héber előtagok (`riport_heber_ragok.txt`):** Eldönteni, hogy a 2 428 db ragozott héber alak (*et-*, *ve-*, *ha-*) megmaradjon-e így, vagy szótári tőre tisztítsuk őket.
-- [ ] **Átírási konvenciók egységesítése:** Egységes vonal rögzítése a magyar fonetikus (Johánán, Jechezkel) és az angolszász (Yochanan, Chavakkuk) írásmód között a teljes repóban.
+- [x] **Ragozott magyar nevek ellenőrzése:** A toldalékos alakok (Mózesnek, Izráelt, Jézust stb.) kiszűrése és javítása.
+- [x] **Zárójeles héber előtagok (`riport_heber_ragok.txt`):** Döntés: a 2 428 db többszavas Maszoréta szerkezet (*bein ha-arbayim*, *et devar YHWH* stb.) megmarad a szöveghűség érdekében, mivel a lexikon már Strong-szótőbe vonja őket.
+- [x] **Átírási konvenciók egységesítése:** Egységes vonal rögzítése a magyar fonetikus (Johánán, Jechezkel) és az angolszász (Yochanan, Chavakkuk) írásmód között a teljes repóban.
 
 ## 4. Technikai fejlesztések és jövőbeli bővítés (`MESTER_UTASITAS.md`)
 - [ ] **Kliensoldali kereszthivatkozás-linkelő:** Bekötése a `docs/assets/stepbible.js`-be (pl. `Devarim 6,16` -> `#v-16`).
