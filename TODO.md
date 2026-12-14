@@ -25,3 +25,18 @@
 ## 4. Technikai fejlesztések és jövőbeli bővítés (`MESTER_UTASITAS.md`)
 - [x] **Kereszthivatkozás-linkelő (`linkify_md.py`) + Olvas/Tanul mód kapcsoló (`reading-mode.js`):** Build-szintű relatív Markdown linkek a teljes repóban, valamint egykattintásos Olvas/Tanul nézetváltó.
 - [ ] **Második Szentély-kori iratok (külön főcsoportban):** 1 Henoch, Jubileumok könyve, Ben Sira, 1 Makkabeusok.
+
+## 5. v1.1 Szövegkritikai és formai finomhangolás (Fejezet-audit alapján)
+- [ ] **Tehillim (Zsoltárok) 151 (6–7. vers):** A görög LXX szöveg mellé a Qumrán `11QPsᵃ` tekercs (*151B* zsoltár) fennmaradt héber töredékeinek átírása és pótlása.
+- [ ] **Yochanan (János) 1:**
+  - [x] **18., 28., 34. vers jegyzetei:** A nyersen maradt LaTeX kézirat-kódok (`(\mathfrak{P}^{66})`, `(\aleph*)`, `(\Theta)`) cseréje natív Unicode karakterekre (**𝔓⁶⁶**, **א\***, **Θ**), valamint a korpuszszintű LaTeX-maradványok ellenőrzése (93 fájl tisztítva).
+  - [ ] **14. vers jegyzete:** A *monogenēs* / *Jachid* („egyetlen, egyedülálló” – vö. `Ivrim 11,17`) jelentésárnyalatának pontosítása.
+- [ ] **Mattitjáhú (Máté) 5,22:** Az *„ok nélkül”* (*eike*) bizánci többlet szögletes zárójelbe (`[ok nélkül]`) tétele a főszövegben, összhangban az alexandriai kéziratokkal (`𝔓⁶⁴`, `א`, `B`) és a fejezetvégi jegyzettel.
+- [ ] **Iggeret el ha-Romiyim (Róma) 7,1:** Jegyzet kiegészítése a görög *eph' hoson chronon zē* („amíg él”) szintaktikai kettősségéről (vonatkozhat az emberre és a Tóra érvényességére is, vö. `Mattitjáhú 5,18`).
+- [ ] **Iggeret el ha-Kolosim (Kolossé) 2,18:** A fejezetvégi jegyzetsorból kimaradt **13., 16. és 18. vers** szövegkritikai elemzésének pótlása (különös tekintettel a 18. vers *heōraken* vs. *mē heōraken* – „látott” vs. „[nem] látott” variánsára).
+- [ ] **Jirmijahu (Jeremiás) 31:**
+  - [ ] **32. vers jegyzete:** Az MT (*ve-anokhi ba'alti vam* – „férjük voltam nekik”) és a görög LXX / `Ivrim 8,9` (*kagō ēmelēsa autōn* – „nem törődtem velük”, *ga'alti* olvasat) közötti szövegkritikai eltérés rögzítése.
+  - [ ] **40. vers jegyzete:** Ketiv átírási elütés javítása (`ha-shedemot` -> `ha-sheremot` a *resh* mássalhangzós alaknál).
+- [ ] **Iggeret el ha-Ivrim (Zsidók) 8:**
+  - [ ] **9. vers jegyzete:** Az MT (`Jirmijahu 31,32`) és az LXX idézet közötti eltérés szövegkritikai jegyzetének pótlása.
+  - [x] **10. vers jegyzete:** A *„Különleges Szellem”* kifejezés egységesítése a korpuszban használt **Ruach HaKodesh** / **Szent Szellem** formára (korpuszszintű tisztítás elvégezve).
