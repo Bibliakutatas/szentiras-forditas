@@ -32642,7 +32642,8 @@ szamár állkapcsával (*bi-lechi ha-chamor*) megvertem ezer férfit (*hikkeiti 
 * **Szövegkritikai megjegyzések (MT, Ketiv/Qere):**
   * **31:21:** A maszoréta mássalhangzós szövegben (Ketiv) *halakhti* (régies E/2 nőnemű raggal), míg a Qere a standard *halakht* („amelyen elmentél”) alakot pontoz.
   * **31:38:** A Ketiv mássalhangzós szövegben a *ba'im* („jönnek”) szó mássalhangzói kimaradtak (a pontozás a margóról pótolja), míg a Qere és a párhuzamos formulák (**31:27, 31**) rögzítik a *hinneh jamim ba'im* („Íme, napok jönnek”) teljes szöveget.
-  * **31:40:** A Ketiv alak *ha-shedemot* (הַשְּׁרֵמוֹת – „a mezők / pusztaságok”, *resh*-sel), míg a Qere *ha-shedemot* (הַשְּׁדֵמוֹת – „a szántóföldek / teraszos mezők”, *dalet*-tel) olvasatot pontoz.
+  * **31:40:** A Ketiv alak *ha-sheremot* (הַשְּׁרֵמוֹת – „a mezők / pusztaságok”, *resh*-sel)
+* **31:32 (MT vs. LXX / [Ivrim 8,9](../../brit-chadashah/19-ivrim/08.md#v-9)):** A héber Maszoréta szövegben *ve-anokhi ba'alti vam* („pedig én férjük voltam nekik”) áll, míg a görög **Septuaginta (LXX)** – és nyomában az **[Ivrim 8,9](../../brit-chadashah/19-ivrim/08.md#v-9)** – a hasonló mássalhangzós *ga'alti* („megutáltam / elfordultam tőlük”) gyökből olvasva *kagō ēmelēsa autōn* („és én sem törődtem velük”) formát fordít., míg a Qere *ha-shedemot* (הַשְּׁדֵמוֹת – „a szántóföldek / teraszos mezők”, *dalet*-tel) olvasatot pontoz.
 
 
 ---
@@ -46891,7 +46892,7 @@ szamár állkapcsával (*bi-lechi ha-chamor*) megvertem ezer férfit (*hikkeiti 
 
 **5.** Testvéreim (*hoi adelphoi mou*; Qumrán: *ahaj*) szépek (*kaloi*) és nagyok (*kai megaloi*; Qumrán: *hat-tovim ve-hag-gedolim*) voltak, és nem bennük (*kai ouk eudokēsen en autois*; Qumrán: *ve-lo racah bam*) gyönyörködött **YHWH** (*Kyrios*; Qumrán: *YHWH*).
 
-**6.** Kimentem (*exēlthon*; Qumrán: *va-ece*) a filiszteus (**Peleshet**, *eis synantēsin tō allophylō*; Qumrán: *li-qrat Pelishtí*) elé, és megátkozott engem (*kai epērasato me*; Qumrán: *vaj-jeqalleleni*) bálványaival (*en tois eidōlois autou*; Qumrán: *be-eloháv*).
+**6.** Kimentem (*exēlthon*; Qumrán 11QPsᵃ 151B: *va-ece* a filiszteus (**Peleshet**, *eis synantēsin tō allophylō*; Qumrán: *li-qrat Pelishtí*) elé, és megátkozott engem (*kai epērasato me*; Qumrán: *vaj-jeqalleleni*) bálványaival (*en tois eidōlois autou*; Qumrán: *be-eloháv*).
 
 **7.** Én pedig (*egō de*), kirántva (*spasamenos*) az ő saját kardját (*tēn par' autou makhairan*), lefejeztem őt (*apekephalisa auton*), és elvettem (*kai ērā*) a gyalázatot (*oneidos*) **Yisrael** (Yisrael) fiairól (*ex huiōn Israēl*).
 

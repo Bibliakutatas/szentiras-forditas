@@ -329,7 +329,7 @@
 
 **21.** Hallottátok, hogy megmondatott a régieknek: *»Ne ölj!«* [Ne gyilkolj! – *Lo tirtzach*, Shemot 20,13], és aki öl, méltó az ítéletre.
 
-**22.** Én pedig mondom nektek, hogy mindaz, aki ok nélkül haragszik testvérére, méltó az ítéletre; aki pedig azt mondja testvérének: *»Reka«* [arámi: üresfejű / semmirekellő], méltó a Nagytanács (*Sanhedrin*) elé; aki pedig azt mondja: *»Bolond«* [héb. *moreh* / gör. *more* – istentelen lázadó], méltó a tüzes **Gehennára** [Hinnom völgyének tüzére].
+**22.** Én pedig mondom nektek, hogy mindaz, aki [ok nélkül] haragszik testvérére, méltó az ítéletre; aki pedig azt mondja testvérének: *»Reka«* [arámi: üresfejű / semmirekellő], méltó a Nagytanács (*Sanhedrin*) elé; aki pedig azt mondja: *»Bolond«* [héb. *moreh* / gör. *more* – istentelen lázadó], méltó a tüzes **Gehennára** [Hinnom völgyének tüzére].
 
 **23.** Ha tehát áldozatodat (*korban* / gör. *doron*) viszed az oltárra (*mizbeach*), és ott eszedbe jut, hogy testvérednek valami panasza van ellened,
 
@@ -7515,7 +7515,7 @@ Ha kizárólag a *„meg van írva”* elvét követjük, akkor a pénteki (*par
 
 **13.** akik nem vérből (*dam*), sem a test akaratából (*retzon basar*), sem férfiú akaratából (*retzon ish*), hanem **Elohim**-tól születtek (*noldu me-Elohim*)!
 
-**14.** És az Ige (*ha-Davar*) testté lett (*nihyah basar* / gör. *sarx egeneto*), és sátort vert (*shakhan* / gör. *eskēnōsen* – vö. [Shemot 25,8](../../tanakh/02-shemot/25.md#v-8); 40,34–35) miközöttünk, és láttuk az ő dicsőségét (*kavod* / gör. *doxa*), mint az Atya egyszülöttjének (*Jachid* / gör. *Monogenēs*) dicsőségét, aki teljes kegyelemmel (*chesed* / gör. *charis*) és igazsággal (*emet* / gör. *alētheia* – vö. [Shemot 34,6](../../tanakh/02-shemot/34.md#v-6))!
+**14.** És az Ige (*ha-Davar*) testté lett (*nihyah basar* / gör. *sarx egeneto*), és sátort vert (*shakhan* / gör. *eskēnōsen* – vö. [Shemot 25,8](../../tanakh/02-shemot/25.md#v-8); 40,34–35) miközöttünk, és láttuk az ő dicsőségét (*kavod* / gör. *doxa*), mint az Atya egyszülöttjének [egyetlen, egyedülállójának] (*Jachid* / gör. *Monogenēs* – vö. [Ivrim 11,17](../19-ivrim/11.md#v-17)) dicsőségét, aki teljes kegyelemmel (*chesed* / gör. *charis*) és igazsággal (*emet* / gör. *alētheia* – vö. [Shemot 34,6](../../tanakh/02-shemot/34.md#v-6))!
 
 **15.** **Yochanan** tanúskodik őróla, és kiált, mondván: „Ő volt az, akiről mondtam: »Aki utánam jön, megelőzött engem, mert előbb volt nálam!«”
 
@@ -12866,7 +12866,8 @@ Ha kizárólag a *„meg van írva”* elvét követjük, akkor a pénteki (*par
     3. **A bűn törvénye** (*ho nomos tēs hamartias*, 23., 25. vers) – a bukott emberi testben működő kényszerítő erő, amely a Tóra megszegésére hajt.
     4. **A törvényszerűség** (*ton nomon*, 21. vers) – az a tapasztalati szabály, hogy a jó szándék mellett is ott leselkedik a rossz.
   * Még ebben a belső küzdelemben is a hívő végső állásfoglalása egyértelmű (25. vers): *„én magam az elmémmel **Elohim Tórájának** szolgálok”* (*douleuō nomō Theou*).
-* **Szövegkritikai megjegyzések (6., 14., 25. vers):**
+* **Szövegkritikai megjegyzések (1., 6., 14., 25. vers):**
+    * **1. vers (*„amíg él [*eph' hoson chronon zē*]”*):** A görög szerkezet szintaktikailag kétértelmű: jelentheti azt is, hogy *„amíg az ember él”*, és azt is, hogy *„amíg a Tóra él/érvényben van”* (vö. Mattitjáhú 5,18); a 2. vers házassági példája az emberre vonatkoztatja.
   * **6. vers (*„meghalva annak [*apothanontes*], amiben fogva voltunk”*):** A legkorábbi és legmegbízhatóbb kéziratok (Sinaiticus, Alexandrinus, Vaticanus, C, D) az *apothanontes* („meghalva”) alakot őrizték meg, míg a Textus Receptus Erasmus egyetlen késői mínuszkulája alapján az *apothanontos* („amikor meghalt [a Tóra]”) hibás olvasatot vette át – amely teljesen eltorzította a vers értelmét.
   * **25. vers (*„Hála Elohim-nak [*Charis tō Theō*]”*):** A korai alexandriai tanúk (Sinaiticus, Alexandrinus, C²) a *Charis tō Theō* („Hála Elohim-nak”) felkiáltást tartalmazzák, míg a Vaticanus (B) és a Codex Bezae (D) az *Eucharistō tō Theō* („Hálát adok Elohim-nak”) formát őrizte meg.
 
@@ -16874,9 +16875,10 @@ Ha kizárólag a *„meg van írva”* elvét követjük, akkor a pénteki (*par
   * **„Amelyek az eljövendő dolgok árnyképei (*ha estin skia tōn mellontōn*), a test pedig a Messiásé” (17. vers):** A görög szövegben **jelen idő** áll (*estin* = „vannak”, nem pedig múlt idő, hogy „voltak”!): az ünnepek, az újholdak és a szombatok az eljövendő messiási korszak (*ha-olam ha-ba*, vö. [Zekharjah 14,16](../../tanakh/25-zekharjah/14.md#v-16); [Jeshajahu 66,23](../../tanakh/12-jeshajahu/66.md#v-23)) prófétai árnyképei, amelyeknek lényege és teste (*to de sōma*) maga a **Messiás** (tehát csak a Messiás közössége ítélheti meg ezeket, nem a kívülálló aszkéták)!
 * **A *[Jeshajahu 29,13](../../tanakh/12-jeshajahu/29.md#v-13) (LXX)* idézete a 22. versben: az „emberek parancsolatai” ellen:**
   * A 22. vers (*„az emberek parancsolatai és tanításai szerint”*) szó szerint ugyanazt a **[Jeshajahu 29,13](../../tanakh/12-jeshajahu/29.md#v-13) (LXX)** próféciát idézi, amelyet maga **Yehoshua** is idézett a **Mattitjáhú 15,9** és **[Markus 7,7](../02-markus/07.md#v-7)** szakaszokban: **Pál** nem **Elohim** Tóráját, hanem az **emberek által kitalált tilalmakat** (*„Ne nyúlj hozzá, meg se ízleld, meg se érintsd”*, 21. vers) utasítja el!
-* **Szövegkritikai megjegyzések (2., 11., 13., 16., 18. vers):**
+* **Szövegkritikai megjegyzések (2., 11., 18. vers):**
   * **2. vers (*„Elohim titkának megismerésére, amely a Messiás [*tou mystēriou tou Theou, Christou*]”*):** A legkorábbi alexandriai tanúk (P⁴⁶, Vaticanus) ezt a tömör, mély teológiai összefoglalást őrizték meg, míg a későbbi másolók különféle értelmező kiegészítésekkel (*tou Theou kai Patros kai tou Christou*) látták el.
   * **11. vers (*„a testi bűnös test levetésében [*en tē apekdysei tou sōmatos tēs sarkos*]”*):** A legkorábbi kódexek (P⁴⁶, Sinaiticus, Alexandrinus, Vaticanus, C, D*) a tömör *tou sōmatos tēs sarkos* („a testi test”) kifejezést őrizték meg, míg a későbbi bizánci kéziratok beszúrták a *tōn hamartiōn* („a bűnöknek”) magyarázó birtokos jelzőt.
+    * **18. vers (*„amiket [nem] látott [*ha [mē] heōraken*]”*):** A legkorábbi alexandriai tanúk (𝔓⁴⁶, א*, B, D*) a tagadószó nélküli *ha heōraken* („amiket látott” – gúnyosan utalva az álmisztikus látomásokra, amelyekkel kérkedtek) alakot őrizték meg, míg a későbbi bizánci kéziratok beszúrták a *mē* („nem”) tagadószót.
 
 
 ---
@@ -18721,7 +18723,8 @@ Ha kizárólag a *„meg van írva”* elvét követjük, akkor a pénteki (*par
     2. **Mi az Új Szövetség törvénykönyve? (10. vers):** Nem egy új, Tóra nélküli vallás, hanem maga **Elohim Tórája** (*nomous mou* / héb. **אֶת־תּוֹרָתִי**, *et-Torati* – „az én Tórámat”): *„Tóráimat az ő elméjükbe adom, és az ő szívükbe írom azokat”*! A különbség nem a Tóra tartalmában, hanem annak helyében rejlik: a Sínai-hegyen kőtáblákra írt Tóra a Megújított Szövetségben a **Szent Szellem** által a hívők **szívébe íratik** (**[Jechezkel 36,26–27](../../tanakh/14-jechezkel/36.md#v-26)**)!
     3. **Miért vált elavulttá az „első” (*hē prōtē*, 7., 13. vers)?:** A **7. és 9. vers** egyértelműen megmondja: nem a Tóra parancsolatai voltak hibásak, hanem a nép hűtlensége miatt (*„mert **ők** nem maradtak meg az én szövetségemben”*, 9. vers) a kőtáblákra írt külső szövetségkötés (*hē prōtē diathēkē* – a Sínai-hegyi szövetségi adminisztráció) önmagában nem tudta megújítani az emberi szívet.
     4. **A 13. vers pontos ideje (*Engys aphanismou* – „közel van az elmúláshoz”):** A szerző nem múlt időben beszél (*„már elmúlt”*), hanem **jelen időben** (*engys aphanismou* = „közel van az elmúláshoz”) – prófétai pontossággal utalva arra, hogy a Sínai-hegyi földi templomi rend hamarosan véget ér a jeruzsálemi Templom Kr. u. 70-es pusztulásakor!
-* **Szövegkritikai megjegyzések (4., 6., 11., 12. vers):**
+* **Szövegkritikai megjegyzések (4., 9., 11., 12. vers):**
+    * **9. vers (*„és én sem törődtem velük [*kagō ēmelēsa autōn*]”*):** Az idézet a görög **Septuaginta** (LXX [Jirmijahu 38,32](../../tanakh/13-jirmijahu/38.md#v-32)) szövegét követi, amely a héber MT *ba'alti* („férjük voltam”) igéje helyett a *ga'alti* („elfordultam tőlük / megutáltam”) olvasatot tükrözi.
   * **4. vers (*„mivel vannak [a Tóra szerint – kata nomon] ajándékokat bemutató papok”*):** A legkorábbi 3–4. századi tanúk (P⁴⁶, Sinaiticus, Alexandrinus, Vaticanus, D*) a névelő nélküli *kata nomon* („törvény szerint”) alakot őrizték meg, míg a későbbi bizánci kéziratok beszúrták a *ton* határozott névelőt.
   * **11. vers (*„És nem tanítja többé ki-ki az ő polgártársát [*ton politēn autou*]”*):** A legkorábbi kódexek (P⁴⁶, Sinaiticus, Alexandrinus, Vaticanus, D*) a *ton politēn* („polgártársát” – a Septuaginta **[Jirmijahu 31,34](../../tanakh/13-jirmijahu/31.md#v-34)** pontos szövege szerint) szót őrizték meg, míg a későbbi bizánci kéziratok *ton plēsion* („felebarátját”) szóra cserélték.
   * **12. vers (*„és az ő bűneikről [és törvényszegéseikről – kai tōn anomiōn autōn] többé meg nem emlékezem”*):** A legkorábbi alexandriai tanúk (P⁴⁶, Sinaiticus*, Vaticanus) a tömör *kai tōn hamartiōn autōn* („és az ő bűneikről”) formulát őrizték meg, míg a Sinaiticus javítója, az Alexandrinus, a D és a bizánci többség kiegészítette a *kai tōn anomiōn autōn* („és az ő törvényszegéseikről”) szavakkal a 10,17 hatására.
