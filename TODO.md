@@ -40,3 +40,8 @@
 - [x] **Iggeret el ha-Ivrim (Zsidók) 8:**
   - [x] **9. vers jegyzete:** Az MT (`Jirmijahu 31,32`) és az LXX idézet közötti eltérés szövegkritikai jegyzetének pótlása.
   - [x] **10. vers jegyzete:** A *„Különleges Szellem”* kifejezés egységesítése a korpuszban használt **Ruach HaKodesh** / **Szent Szellem** formára (korpuszszintű tisztítás elvégezve).
+
+## 6. v1.2 Korpuszszintű névkonvenció-egységesítés (Y-alapú héber átírás)
+- [ ] **Egységes Y-alapú héber névszótár rögzítése:** A teljes repóban (főszöveg, jegyzetek, tartalomjegyzék, fájlnevek/linkek) minden bibliai személy- és könyvnév egységesítése az angolszász/tudományos Y-alapú héber átírásra (pl. *Jeremiás / Jeremiah / Jirmijahu* -> **Yirmeyahu**, *Ézsaiás / Jeshajahu* -> **Yeshayahu**, *Ezékiel / Jechezkel* -> **Yechezkel**, *János / Johánán* -> **Yochanan**, *József / Yosef* -> **Yosef**, *Jákób / Ja'akov* -> **Ya'akov**).
+- [ ] **Kivétellista (szigorúan ragaszkodunk hozzá):** A kanonizált formák védelme (*Yahweh* / **YHWH**, **Yehoshua**, **Moshe**, **Elohim**), valamint az újszövetségi görög/római nevek szétválasztása a héber eredetűektől.
+- [ ] **Python audit és csere-script futtatása:** Előszűrés (diagnosztika minden névváltozatra és ragozott alakra) -> tömeges csere -> `linkify_md.py` újrafuttatása a kereszthivatkozások frissítéséhez.
