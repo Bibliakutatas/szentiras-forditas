@@ -4,6 +4,17 @@ Az **1 Henoch** (más néven *Etióp Henoch könyve*, *Ge'ez*: *Maṣḥafa Heno
 
 ---
 
+## Miért szerepel az 1 Henoch ebben a gyűjteményben? (Eredete, bevételének oka és kánoni határvonala)
+
+1. **Kánoni határvonal (nem része a héber kánonnak):** Az **1 Henoch** nem tartozik a héber Szentírás (*Tanakh*) és a *Brit Chadashah* kánonjához. Ezért nem a Szentírás részeként, hanem külön főcsoportban (**Második Szentély-kori iratok**) szerepel, mint kortörténeti, szövegkritikai és teológiai segédeszköz.
+2. **Eredete és qumráni hitelesítése:** A mű öt önálló, a **Kr. e. 4. és 1. század között** arámi és héber nyelven keletkezett zsidó iratból állt össze. Noha teljes terjedelmében csak az etióp egyház *Ge'ez* nyelvű hagyományában maradt fenn, a Holt-tengeri tekercsek (*4QEnᵃ–ᵍ*, *4QEnastrᵃ–ᵈ*, *4QEnGiants*) tizenegy kéziratának felfedezése igazolta ókori zsidó eredetét és szöveghűségét.
+3. **A bevétel teológiai és Tóra-jogi oka:**
+   * **Újszövetségi idézetek és háttér:** Az Újszövetség szerzői ismerték és idézték ezt a hagyománykört: a [Yehudah 1,14–15](../../brit-chadashah/26-yehudah/01.md#v-14) szó szerint idézi az [1 Henoch 1,9](01.md#v-9) jövendölését, a [2Kefa 2,4](../../brit-chadashah/22-kefa-bet/02.md#v-4) és a [Yehudah 1,6](../../brit-chadashah/26-yehudah/01.md#v-6) a bukott Őrzők megkötözésére utal, míg az **Emberfia** (*Walda Sab'*) eszkatologikus bírói alakja (*37–71. fejezet*) közvetlen hátteret ad az evangéliumok tanításához.
+   * **A 364 napos naptár és a Tóra ünnepei:** A *Csillagászati könyv* ([72–82. fejezet](72.md)) megőrzi a Második Szentély-kori papi-qumráni irányzat **364 napos szoláris naptárát**, amelynek célja az volt, hogy YHWH ünnepei (*mo'adim*, [Vayikra 23,1–44](../../tanakh/03-vayikra/23.md#v-1)) minden évben fix hétköznapra essenek, és soha ne ütközzenek a heti *Shabbat*-tal.
+4. **Magyar nyelvű hiánypótlás:** Az *1 Henoch* teljes, eredeti arámi/etióp szövegtanúkra támaszkodó, szöveghű magyar fordítása tudományos jegyzetapparátussal eddig nem állt az olvasók rendelkezésére.
+
+---
+
 ## Az 1 **Henoch** öt fő könyve és felépítése
 
 Az ötös tagolású gyűjtemény – amely tudatosan a Tóra (*Chumash*) és a Tehillim könyve ötös szerkezetét idézi – az alábbi fő egységekből áll:

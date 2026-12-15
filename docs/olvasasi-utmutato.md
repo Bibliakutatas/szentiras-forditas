@@ -36,6 +36,9 @@ A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, 
   * **Ketuvim (כְּתוּבִים – Írások):** Zsoltárok (*Tehillim*), Példabeszédek (*Mishlé*), bölcsességi és történeti könyvek.
 * **Brit Chadashah (בְּרִית חֲדָשָׁה – Megújított Szövetség, Yirmeyahu 31,31):**
   * Az evangéliumok, az Apostolok Cselekedetei (*Ma'asei HaShlichim*), az apostoli levelek és a Jelenések könyve (*Chazon Yochanan*), amelyek minden sorukkal a **Tanakh** talaján állnak.
+* **Második Szentély-kori iratok (Kánonon kívüli kortörténeti és teológiai források):**
+  * Külön főcsoportban – a héber kánontól szigorúan elkülönítve – közöljük a Második Szentély korában (Kr. e. 4–1. sz.) keletkezett legfontosabb zsidó iratokat (elsőként az **[1 Henoch](masodik-szentely/01-henoch-alef/index.md)** teljes szövegét).
+  * **Miért szerepelnek itt?** Bár ezek a művek **nem** részei a kánoni Szentírásnak (*Tanakh* / *Brit Chadashah*), elsőrangú történeti, naptári és teológiai háttérforrások: megőrzik a qumráni Tóra-hű körök hagyományait, és közvetlenül megvilágítják a **Brit Chadashah** szerzőinek fogalomvilágát és idézeteit (pl. [Yehudah 1,14–15](brit-chadashah/26-yehudah/01.md#v-14); [2Kefa 2,4](brit-chadashah/22-kefa-bet/02.md#v-4)).
 
 ---
 
