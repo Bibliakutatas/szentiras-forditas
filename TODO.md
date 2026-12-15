@@ -24,7 +24,10 @@
 
 ## 4. Technikai fejlesztések és jövőbeli bővítés (`MESTER_UTASITAS.md`)
 - [x] **Kereszthivatkozás-linkelő (`linkify_md.py`) + Olvas/Tanul mód kapcsoló (`reading-mode.js`):** Build-szintű relatív Markdown linkek a teljes repóban, valamint egykattintásos Olvas/Tanul nézetváltó.
-- [ ] **Második Szentély-kori iratok (külön főcsoportban):** 1 Henoch, Jubileumok könyve, Ben Sira, 1 Makkabeusok.
+- [x] **Második Szentély-kori iratok – 1. könyv: 1 Henoch (`01-henoch-alef`):** Teljes fordítás (`1–108. fejezet + áttekintő index`), arámi qumráni töredékek (`4QEnᵃ–ᵍ`, `4QEnastrᵃ–ᵈ`) + korai görög tanúk (*Akhmim-kódex*, *Chester Beatty–Michigan papirusz*) + etióp szöveg, **Yehudah 1:14–15** és **2Kefa 2:4** kapcsolatokkal, 0 hibás v2.0 minőségbiztosítási audittal.
+- [ ] **Második Szentély-kori iratok – 2. könyv: Jubileumok könyve (`02-jubileumok`):** Héber qumráni kéziratok (`4QJub`) + etióp szöveg, Tóra-jogi (Szombat, 364 napos naptár, ünnepek, szövetségi tisztaság) fókusszal.
+- [ ] **Második Szentély-kori iratok – 3. könyv: Ben Sira / Sirák fia (`03-ben-sira`):** Héber qumráni (`2Q18`, `11QPsᵃ`), maszadai és kairói genizai szövegek + LXX, Tóra-bölcsességi és **Yaakov** párhuzamokkal.
+- [ ] **Második Szentély-kori iratok – 4. könyv: 1 Makkabeusok (`04-makkabeusok-alef`):** Héber eredetire visszavezethető LXX szöveg, a **Chanukah** (**Yochanan 10:22**) és a Tóra-hű maradék történeti hátterével.
 
 ## 5. v1.1 Szövegkritikai és formai finomhangolás (Fejezet-audit alapján)
 - [x] **Tehillim (Zsoltárok) 151 (6–7. vers):** A görög LXX szöveg mellé a Qumrán `11QPsᵃ` tekercs (*151B* zsoltár) fennmaradt héber töredékeinek átírása és pótlása.
@@ -45,3 +48,7 @@
 - [x] **Egységes Y-alapú héber névszótár rögzítése:** A teljes repóban (főszöveg, jegyzetek, tartalomjegyzék, fájlnevek/linkek) minden bibliai személy- és könyvnév egységesítése az angolszász/tudományos Y-alapú héber átírásra (pl. *Jeremiás / Jeremiah / Jirmijahu* -> **Yirmeyahu**, *Ézsaiás / Jeshajahu* -> **Yeshayahu**, *Ezékiel / Jechezkel* -> **Yechezkel**, *János / Johánán* -> **Yochanan**, *József / Yosef* -> **Yosef**, *Jákób / Ja'akov* -> **Ya'akov**).
 - [x] **Kivétellista (szigorúan ragaszkodunk hozzá):** A kanonizált formák védelme (*Yahweh* / **YHWH**, **Yehoshua**, **Moshe**, **Elohim**), valamint az újszövetségi görög/római nevek szétválasztása a héber eredetűektől.
 - [x] **Python audit és csere-script futtatása:** Előszűrés (diagnosztika minden névváltozatra és ragozott alakra) -> tömeges csere -> `linkify_md.py` újrafuttatása a kereszthivatkozások frissítéséhez.
+
+## 7. v2.0 Második Szentély-kori iratok és linkelő-fejlesztés (2026.12.15.)
+- [x] **1 Henoch (Etióp Henoch könyve / Sefer Chanoch Alef) lezárása:** Mind az 5 fő könyv (*Őrzők könyve*, *Példázatok könyve*, *Csillagászati könyv*, *Álomlátások könyve*, *Henoch levele és függelékek*) elkészült és publikálva.
+- [x] **Kereszthivatkozás-linkelő (`linkify_md.py` és `book_map.json`) bővítése:** A `henoch-alef` útvonal, valamint a `Mattitjáhú`, `Yirmeyahu`, `Yeshayahu`, `Yechezkel`, `Chazon`, `1–2Tesalonikim` és `1–2Kefa` aliasok bekötése a build-szintű linkelőbe.
