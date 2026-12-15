@@ -1,0 +1,8 @@
+# A Bibliát Kutatom – Szöveghű Bibliafordítás (AI Korpusz)
+
+> Zsinórmérték: Kizárólag a leírt Ige (MT + LXX / görög eredeti), dogmatikus sallangok nélkül, Tóra-jogi és szövegkritikai apparátussal.
+> Névhasználat: YHWH, Elohim, Yehoshua, Moshe, David, Avraham, Yisrael, Micrayim, Tóra, bemerítkezés, visszafordulás, kihívott közösség.
+
+## Teljes letölthető korpuszfájlok (versek + fejezetvégi elemzések)
+- [Tanakh (Ószövetség) teljes korpusz](llms-tanakh.txt)
+- [Brit Chadashah (Újszövetség) teljes korpusz](llms-brit-chadashah.txt)
