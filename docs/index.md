@@ -7,7 +7,7 @@
 * **Szent Nevek megőrzése:** A Teremtő szent nevét (**YHWH** – *Yahweh / Jahve*), valamint a bibliai szereplők és helyszínek eredeti héber neveit (**Yehoshua**, **Moshe**, **Avraham**, **Yisrael**, **Micrayim**) változatlanul hagyjuk, hogy ne vesszen el a szöveg eredeti jelentésrétege.
 * **Szövegkritikai jegyzetek:** Minden fejezet végén nyers, teológiai és jogi elemzés segíti a mélyebb megértést.
 
-## Elkészült könyvek (A teljes Tanakh elkészült – folytatás a Brit Chadashah könyveivel)
+## Elkészült könyvek (A teljes Tanakh és Brit Chadashah elkészült)
 
 <details>
 <summary><strong>Tanakh (Ószövetség)</strong></summary>
@@ -28,20 +28,20 @@
 <summary><strong>Nevi'im</strong></summary>
 
 <ul>
-  <li><strong><a href="tanakh/06-yehoshua/01/">Yehoshua / Yehoshua (1–24. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/06-yehoshua/01/">Yehoshua / Józsué (1–24. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/07-shofetim/01/">Shofetim / Bírák (1–21. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="tanakh/08-shmuel-alef/01/">Shmuel Alef / 1 Shmuel (1–31. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="tanakh/09-shmuel-bet/01/">Shmuel Bet / 2 Shmuel (1–24. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/08-shmuel-alef/01/">Shmuel Alef / 1 Sámuel (1–31. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/09-shmuel-bet/01/">Shmuel Bet / 2 Sámuel (1–24. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/10-melakhim-alef/01/">Melakhim Alef / 1 Királyok (1–22. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/11-melakhim-bet/01/">Melakhim Bet / 2 Királyok (1–25. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="tanakh/12-jeshajahu/01/">Yeshayahu / Yeshayahu (1–66. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="tanakh/13-jirmijahu/01/">Yirmeyahu / Yirmeyahu (1–52. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="tanakh/14-jechezkel/01/">Yechezkel / Yechezkel (1–48. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/12-jeshajahu/01/">Yeshayahu / Ézsaiás (1–66. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/13-jirmijahu/01/">Yirmeyahu / Jeremiás (1–52. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/14-jechezkel/01/">Yechezkel / Ezékiel (1–48. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/15-hoshea/01/">Hoshea / Hóseás (1–14. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="tanakh/16-joel/01/">Jo'el / Yoel (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/16-joel/01/">Yoel / Jóel (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/17-amos/01/">Amos / Ámósz (1–9. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/18-ovadjah/01/">Ovadjah / Abdiás (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="tanakh/19-jonah/01/">Yonah / Yonah (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/19-jonah/01/">Yonah / Jónás (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/20-mikhah/01/">Mikhah / Mikeás (1–7. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/21-nachum/01/">Nachum / Náhum (1–3. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/22-chavakkuk/01/">Chavakkuk / Habakuk (1–3. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
@@ -58,7 +58,7 @@
 <ul>
   <li><strong><a href="tanakh/27-tehillim/01/">Tehillim / Zsoltárok (1–150. + 151. LXX/Qumrán fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/28-mishle/01/">Mishlé / Példabeszédek (1–31. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="tanakh/29-ijjov/01/">Iyov / Iyov (1–42. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="tanakh/29-ijjov/01/">Iyov / Jób (1–42. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/30-shir-hashirim/01/">Shir HaShirim / Énekek éneke (1–8. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/31-ruth/01/">Ruth (1–4. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="tanakh/26-ejkhah/01/">Ejkhah / Siralmak (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
@@ -81,7 +81,7 @@
   <li><strong><a href="brit-chadashah/01-mattitjahu/01/">Mattitjáhú (Máté) (1–28. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/02-markus/01/">Markus (Márk) (1–16. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/03-lukas/01/">Lukas (Lukács) (1–24. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="brit-chadashah/04-yochanan/01/">Yochanan (Yochanan) (1–21. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/04-yochanan/01/">Yochanan (János) (1–21. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/05-maasei-hashlichim/01/">Ma'asei HaShlichim (Apostolok cselekedetei) (1–28. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/06-romiyim/01/">Iggeret el ha-Romiyim (Rómaiakhoz írt levél) (1–16. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/07-korintim-alef/01/">Iggeret Rishonah el ha-Korintim (Korinthusiakhoz írt első levél) (1–16. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>

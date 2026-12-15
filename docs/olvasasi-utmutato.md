@@ -6,25 +6,25 @@ Ez a kiadás a **Tanakh** (Héber Szentírás: *Tóra, Nevi'im, Ketuvim*) és a 
 
 ## 1. Eredeti nevek és hagyományos megfelelőik
 
-A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, hogy az Ó- és Újszövetség szereplői közötti közvetlen kapcsolat azonnal látható legyen (például *Yehoshua* és *Yehoshua*, vagy *Yaakov* és *Yaakov* azonos neve).
+A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, hogy az Ó- és Újszövetség szereplői közötti közvetlen kapcsolat azonnal látható legyen (például az ószövetségi *Yehoshua* (Józsué) és a Messiás *Yehoshua*, vagy az ősatya *Yaakov* (Jákób) és az apostol *Yaakov* (Jakab) azonos neve).
 
 ### Isteni nevek és címek
 * **YHWH (יהוה):** A Teremtő örökkévaló, szövetségi neve (*„Vagyok, aki vagyok”* – Shemot 3,14).
 * **Elohim (אֱלֹהִים):** Isten, a Teremtő és Bíró fenséges megnevezése.
 * **HaMashiach (הַמָּשִׁיחַ):** A Felkent, a Messiás (görögül: *Christos*).
-* **Ruach HaKodesh (רוּחַ הַקֹּדֶשׁ):** A Különleges / Szent Szellem.
+* **Ruach HaKodesh (רוּחַ הַקֹּדֶשׁ):** A Szent Szellem.
 
 ### Személy- és helynevek
 
 | Eredeti név | Hagyományos magyar alak | Eredeti név | Hagyományos magyar alak |
 | :--- | :--- | :--- | :--- |
 | **Avraham** | Ábrahám | **Mattitjáhú** | Máté |
-| **Moshe** | Moshe | **Yochanan** | Yochanan |
-| **Dauid / David** | David | **Kefa (Shim'on)** | Péter (Simon) |
-| **Élijáhu** | Eliyahu | **Yaakov** | Yaakov / Yaakov |
-| **Yeshayahu** | Yeshayahu | **Yehudah** | Yehudah / Yehudah |
-| **Yirmeyahu** | Yirmeyahu | **Sha'ul / Pál** | Saul / Pál |
-| **Yechezkel** | Yechezkel | **Yerushalayim** | Jeruzsálem |
+| **Moshe** | Mózes | **Yochanan** | János |
+| **David** | Dávid | **Kefa (Shim'on)** | Péter (Simon) |
+| **Eliyahu** | Illés | **Yaakov** | Jákób / Jakab |
+| **Yeshayahu** | Ézsaiás | **Yehudah** | Júda / Júdás |
+| **Yirmeyahu** | Jeremiás | **Sha'ul / Pál** | Saul / Pál |
+| **Yechezkel** | Ezékiel | **Yerushalayim** | Jeruzsálem |
 
 ---
 
