@@ -6,13 +6,13 @@ Az **1 Henoch** (más néven *Etióp Henoch könyve*, *Ge'ez*: *Maṣḥafa Heno
 
 ## Az 1 **Henoch** öt fő könyve és felépítése
 
-Az ötös tagolású gyűjtemény – amely tudatosan a Tóra (*Chumash*) és a Zsoltárok könyve ötös szerkezetét idézi – az alábbi fő egységekből áll:
+Az ötös tagolású gyűjtemény – amely tudatosan a Tóra (*Chumash*) és a Tehillim könyve ötös szerkezetét idézi – az alábbi fő egységekből áll:
 
 | Könyv | Fejezetek | Keletkezési idő | Fő szövegtanúk | Központi témák |
 | :--- | :--- | :--- | :--- | :--- |
 | **I. Az Őrzők könyve** (*Book of the Watchers*) | [1–36. fejezet](01.md) | Kr. e. 4–3. sz. | *4QEnᵃ–ᵉ*, görög *Akhmim-kódex*, *Ge'ez* | Az Őrzők bukása (*[Bereshit 6,1–4](../../tanakh/01-bereshit/06.md#v-1)*), **Semyaza** és **Azaz'el** bűne, **Henoch** mennyei tróntermi látomása, közbenjárása és kozmikus utazásai. |
 | **II. A Példázatok könyve** (*Book of Parables / Similitudes*) | [37–71. fejezet](37.md) | Kr. e. 1. sz. vége | *Ge'ez* kéziratok | A Szellemek Ura, a preegzisztens **Emberfia / Választott** (*Walda Sab'*), a királyok és hatalmasok megítélése, valamint **Henoch** felemelése (*70–71. fejezet*). |
-| **III. A Csillagászati könyv** (*Book of the Luminaries*) | [72–82. fejezet](72.md) | Kr. e. 3. sz. | *4QEnastrᵃ–ᵈ* (*4Q208–211*), *Ge'ez* | **Uri'el** kinyilatkoztatása a **364 napos szoláris naptárról** ($4 \times 91$ nap), a nap, a hold és a tizenkét szélkapu törvényeiről. |
+| **III. A Csillagászati könyv** (*Book of the Luminaries*) | [72–82. fejezet](72.md) | Kr. e. 3. sz. | *4QEnastrᵃ–ᵈ* (*4Q208–211*), *Ge'ez* | **Uri'el** kinyilatkoztatása a **364 napos szoláris naptárról** (4 × 91 nap), a nap, a hold és a tizenkét szélkapu törvényeiről. |
 | **IV. Az Álomlátások könyve** (*Book of Dreams*) | [83–90. fejezet](83.md) | Kr. e. 165–160 körül | *4QEnᶜ–ᶠ*, *Ge'ez* | Az Özönvíz látomása (*83–84*) és az **Állatapokalipszis** (*85–90*): Adamtól a Makkabeus-felkelésig, a végítéletig és az Új Yerushalayimig. |
 | **V. **Henoch** levele és a függelékek** (*Epistle of Enoch*) | [91–108. fejezet](91.md) | Kr. e. 2. sz. – Kr. u. 1. sz. | *4QEnᶜ,ᵍ*, görög *Chester Beatty–Michigan papirusz*, *Ge'ez* | A **Hetek Apokalipszise** (*93,1–10; 91,11–17*), jajkiáltások a Tóra-szegő elnyomók ellen, **Noach** születése (*106–107*) és az igazak trónja (*108*). |
 
