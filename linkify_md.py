@@ -9,7 +9,7 @@ pat = re.compile(rf"(?<!\[)\b({names})(?:\s*\([^)]+\))?\s+(\d+)[:,](\d+)(?:[–-
 
 cnt = 0
 for md in sorted(Path("docs").rglob("*.md")):
-    if md.name in {"index.md","olvasasi-utmutato.md","tematikus-mutato.md"}: continue
+    if md.name in {"olvasasi-utmutato.md","tematikus-mutato.md"}: continue
     txt = md.read_text(encoding="utf-8")
     def rep(x):
         global cnt
