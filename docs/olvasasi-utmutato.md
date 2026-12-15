@@ -6,7 +6,7 @@ Ez a kiadás a **Tanakh** (Héber Szentírás: *Tóra, Nevi'im, Ketuvim*) és a 
 
 ## 1. Eredeti nevek és hagyományos megfelelőik
 
-A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, hogy az Ó- és Újszövetség szereplői közötti közvetlen kapcsolat azonnal látható legyen (például *Yehoshua* és *Józsué*, vagy *Ya'akov* és *Jákób* azonos neve).
+A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, hogy az Ó- és Újszövetség szereplői közötti közvetlen kapcsolat azonnal látható legyen (például *Yehoshua* és *Yehoshua*, vagy *Yaakov* és *Yaakov* azonos neve).
 
 ### Isteni nevek és címek
 * **YHWH (יהוה):** A Teremtő örökkévaló, szövetségi neve (*„Vagyok, aki vagyok”* – Shemot 3,14).
@@ -19,12 +19,12 @@ A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, 
 | Eredeti név | Hagyományos magyar alak | Eredeti név | Hagyományos magyar alak |
 | :--- | :--- | :--- | :--- |
 | **Avraham** | Ábrahám | **Mattitjáhú** | Máté |
-| **Moshe** | Mózes | **Yochanan** | János |
-| **Dauid / Dávid** | Dávid | **Kefa (Shim'on)** | Péter (Simon) |
-| **Élijáhu** | Illés | **Ya'akov** | Jakab / Jákób |
-| **Jeshajahu** | Ézsaiás | **Yehudah** | Júdás / Júda |
-| **Jirmijahu** | Jeremiás | **Sha'ul / Pál** | Saul / Pál |
-| **Jechezkel** | Ezékiel | **Yerushalayim** | Jeruzsálem |
+| **Moshe** | Moshe | **Yochanan** | Yochanan |
+| **Dauid / David** | David | **Kefa (Shim'on)** | Péter (Simon) |
+| **Élijáhu** | Eliyahu | **Yaakov** | Yaakov / Yaakov |
+| **Yeshayahu** | Yeshayahu | **Yehudah** | Yehudah / Yehudah |
+| **Yirmeyahu** | Yirmeyahu | **Sha'ul / Pál** | Saul / Pál |
+| **Yechezkel** | Yechezkel | **Yerushalayim** | Jeruzsálem |
 
 ---
 
@@ -34,7 +34,7 @@ A szövegben az ókori sémi környezetben használt eredeti nevek szerepelnek, 
   * **Tóra (תּוֹרָה – Tanítás):** Bereshit (1Mózes), Shemot (2Mózes), Vayikra (3Mózes), Bemidbar (4Mózes), Devarim (5Mózes).
   * **Nevi'im (נְבִיאִים – Próféták):** A korábbi és későbbi próféták könyvei.
   * **Ketuvim (כְּתוּבִים – Írások):** Zsoltárok (*Tehillim*), Példabeszédek (*Mishlé*), bölcsességi és történeti könyvek.
-* **Brit Chadashah (בְּרִית חֲדָשָׁה – Megújított Szövetség, Jirmijahu 31,31):**
+* **Brit Chadashah (בְּרִית חֲדָשָׁה – Megújított Szövetség, Yirmeyahu 31,31):**
   * Az evangéliumok, az Apostolok Cselekedetei (*Ma'asei HaShlichim*), az apostoli levelek és a Jelenések könyve (*Chazon Yochanan*), amelyek minden sorukkal a **Tanakh** talaján állnak.
 
 ---
@@ -75,7 +75,7 @@ A bibliai év hónapjai a holdciklust követik, és minden hónap eleje az **Új
 * **Ujjnyi (*Etzba*):** kb. 1,85 cm
 * **Tenyérnyi (*Tefach*):** 4 ujjnyi ≈ 7,4 cm
 * **Arasz (*Zeret*):** 3 tenyérnyi ≈ 22,2 cm
-* **Sing (*Ammah*):** 6 tenyérnyi ≈ 44,5 cm (a Templomépítésnél használt „szent/királyi sing” ≈ 52 cm, Jechezkel 40,5)
+* **Sing (*Ammah*):** 6 tenyérnyi ≈ 44,5 cm (a Templomépítésnél használt „szent/királyi sing” ≈ 52 cm, Yechezkel 40,5)
 * **Futam (*Stadion*):** kb. 185 méter (8 futam ≈ 1 római mérföld, kb. 1,48 km)
 * **Szombatnapi járóföld:** kb. 900–1100 méter (2000 sing, Ma'asei HaShlichim 1,12)
 
