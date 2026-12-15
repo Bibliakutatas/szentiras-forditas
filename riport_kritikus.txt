@@ -1,4 +1,6 @@
+[Kevert névátírás] docs/brit-chadashah/02-markus/07.md:86 -> Jézus
 [Eltérő igealak (egyék)] docs/brit-chadashah/02-markus/11.md:29 -> egyék
+[Kevert névátírás] docs/brit-chadashah/03-lukas/03.md:69 -> Ábrahám
 [Eltérő igealak (egyék)] docs/brit-chadashah/03-lukas/07.md:73 -> egyék
 [Eltérő igealak (egyék)] docs/brit-chadashah/03-lukas/14.md:3 -> egyék
 [Kevert névátírás] docs/brit-chadashah/05-maasei-hashlichim/18.md:62 -> Korinthus
@@ -10,6 +12,8 @@
 [Eltérő igealak (egyék)] docs/brit-chadashah/14-tesalonikim-bet/03.md:21 -> egyék
 [Eltérő igealak (egyék)] docs/brit-chadashah/14-tesalonikim-bet/03.md:25 -> egyék
 [Eltérő igealak (egyék)] docs/brit-chadashah/14-tesalonikim-bet/03.md:42 -> egyék
+[Duplázott szó zárójelben] docs/masodik-szentely/01-henoch-alef/84.md:19 -> Avraham (Avraham)
+[Duplázott szó zárójelben] docs/masodik-szentely/01-henoch-alef/84.md:19 -> Moshe (Moshe)
 [Eltérő igealak (egyék)] docs/tanakh/01-bereshit/03.md:45 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/01-bereshit/24.md:67 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/01-bereshit/27.md:21 -> egyék
@@ -32,7 +36,6 @@
 [Eltérő igealak (egyék)] docs/tanakh/03-vayikra/07.md:33 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/03-vayikra/07.md:39 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/03-vayikra/08.md:63 -> egyék
-[Eltérő igealak (egyék)] docs/tanakh/03-vayikra/11.md:27 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/03-vayikra/11.md:83 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/03-vayikra/17.md:25 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/03-vayikra/17.md:25 -> egyék
@@ -67,7 +70,4 @@
 [Eltérő igealak (egyék)] docs/tanakh/32-qohelet/05.md:37 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/32-qohelet/06.md:5 -> egyék
 [Eltérő igealak (egyék)] docs/tanakh/36-nechemjah/09.md:73 -> egyék
-[Duplázott szó zárójelben] docs/tanakh/38-2divre-hajamim/24.md:72 -> Yehoshua (Yehoshua)
 [Kevert névátírás] docs/tematikus-mutato.md:18 -> Ábrahám
-[Kevert névátírás] docs/tematikus-mutato.md:41 -> Izráel
-[Kevert névátírás] docs/tematikus-mutato.md:43 -> Izráel
