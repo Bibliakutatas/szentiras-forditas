@@ -1296,3 +1296,6 @@ extra_javascript:
   - assets/stepbible.js
   - assets/reading-mode.js
   - assets/xref.js
+  - Második Szentély-kori iratok:
+    - 1 Henoch (Henoch első könyve):
+      - "1. fejezet": masodik-szentely/01-henoch-alef/01.md
