@@ -97,13 +97,13 @@
   <li><strong><a href="brit-chadashah/17-titus/01/">Iggeret el Titus (Tituszhoz írt levél) (1–3. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/18-filemon/01/">Iggeret el Filemon (Filemonhoz írt levél) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/19-ivrim/01/">Iggeret el ha-Ivrim (Zsidókhoz írt levél) (1–13. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="brit-chadashah/20-yaakov/01/">Iggeret Yaakov (Yaakov levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/20-yaakov/01/">Iggeret Yaakov (Jakab levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/21-kefa-alef/01/">Iggeret Rishonah shel Kefa (Péter első levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/22-kefa-bet/01/">Iggeret Sheniyah shel Kefa (Péter második levele) (1–3. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="brit-chadashah/23-yochanan-alef/01/">Iggeret Rishonah shel Yochanan (Yochanan első levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="brit-chadashah/24-yochanan-bet/01/">Iggeret Sheniyah shel Yochanan (Yochanan második levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="brit-chadashah/25-yochanan-gimel/01/">Iggeret Shlishit shel Yochanan (Yochanan harmadik levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
-  <li><strong><a href="brit-chadashah/26-yehudah/01/">Iggeret Yehudah (Yehudah levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/23-yochanan-alef/01/">Iggeret Rishonah shel Yochanan (János első levele) (1–5. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/24-yochanan-bet/01/">Iggeret Sheniyah shel Yochanan (János második levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/25-yochanan-gimel/01/">Iggeret Shlishit shel Yochanan (János harmadik levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
+  <li><strong><a href="brit-chadashah/26-yehudah/01/">Iggeret Yehudah (Júdás levele) (1. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
   <li><strong><a href="brit-chadashah/27-chazon/01/">Chazon Yochanan (Jelenések könyve) (1–22. fejezet)</a>:</strong> Teljes egészében elkészült és olvasható.</li>
 </ul>
 

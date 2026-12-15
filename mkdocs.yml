@@ -1288,6 +1288,9 @@ nav:
       - "20. fejezet": brit-chadashah/27-chazon/20.md
       - "21. fejezet": brit-chadashah/27-chazon/21.md
       - "22. fejezet": brit-chadashah/27-chazon/22.md
+  - Második Szentély-kori iratok:
+    - 1 Henoch (Henoch első könyve):
+      - "1. fejezet": masodik-szentely/01-henoch-alef/01.md
 
 extra_css:
   - assets/stepbible.css
@@ -1296,6 +1299,3 @@ extra_javascript:
   - assets/stepbible.js
   - assets/reading-mode.js
   - assets/xref.js
-  - Második Szentély-kori iratok:
-    - 1 Henoch (Henoch első könyve):
-      - "1. fejezet": masodik-szentely/01-henoch-alef/01.md
