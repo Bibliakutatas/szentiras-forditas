@@ -59,6 +59,7 @@ for md_file in sorted(DOCS_DIR.rglob("*.md")):
         seg = parts[idx]
         for pattern, repl in REPLACEMENTS:
             seg = pattern.sub(repl, seg)
+        seg = re.sub(r"\*\*([A-Za-zÁÉÍÓÖŐÚÜŰáéíóöőúüű']+)\*\*(-[a-z]+)?\s*\[\1[a-z]*\]", r"**\1**\2", seg)
         seg = seg.replace("****", "**")
         parts[idx] = seg
     updated = "".join(parts)
