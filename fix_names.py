@@ -27,6 +27,7 @@ REPLACEMENTS = [
     (re.compile(r"\bMattityahu\b"), "Mattitjáhú"),
     (re.compile(r"(?<!\[)\bJézus\b(?!\])"), "Yehoshua"),
     (re.compile(r"(?<!\[)\bMózes\b(?!\])"), "Moshe"),
+    (re.compile(r"\bMosheh\b"), "Moshe"),
     (re.compile(r"(?<!\[)\bÁbrahám\b(?!\])"), "Avraham"),
     (re.compile(r"(?<!\[)\bIzráel\b(?!\])"), "Yisrael"),
     (re.compile(r"\b([12])\s*Korinthus\b"), r"\1Korintim"),
