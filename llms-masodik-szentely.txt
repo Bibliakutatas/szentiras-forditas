@@ -51,7 +51,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A teremtési rend (*Chukkot Shamajim*) mint a Tóra engedelmességének tükre (1–3. vers):**
-  * Az **1 **Henoch** 2–5. fejezet** egyetlen összefüggő természeti-jogi érvelést alkot (amelyet a későbbi kézirat-hagyomány tagolt rövid fejezetekre): az égitestek (*nehorajja*, **[Bereshit 1,14–18](../../tanakh/01-bereshit/01.md#v-14)**) és az évszakok rendíthetetlen hűsége (**[Yirmeyahu 31,35–36](../../tanakh/13-jirmijahu/31.md#v-35)**; **33,20.25**) áll szemben az emberek és a bukott őrzők törvényszegésével.
+  * Az **1 Henoch 2–5. fejezet** egyetlen összefüggő természeti-jogi érvelést alkot (amelyet a későbbi kézirat-hagyomány tagolt rövid fejezetekre): az égitestek (*nehorajja*, **[Bereshit 1,14–18](../../tanakh/01-bereshit/01.md#v-14)**) és az évszakok rendíthetetlen hűsége (**[Yirmeyahu 31,35–36](../../tanakh/13-jirmijahu/31.md#v-35)**; **33,20.25**) áll szemben az emberek és a bukott őrzők törvényszegésével.
   * **Újszövetségi párhuzam (*[Yehudah 1,13](../../brit-chadashah/26-yehudah/01.md#v-13)*):** Amikor **Yehudah** az istentelen tévtanítókat *„tévelygő csillagoknak”* (*asteres planētai*) nevezi, akik elhagyták a nekik kijelölt pályát, pontosan az **[1 Henoch 2,1](02.md#v-1)** és **18,15** teológiai gondolatmenetét visszhangozza.
 * **Szövegkritikai megjegyzések (`4QEnᵃ` / `4QEnᶜ` vs. Görög vs. Etióp):**
   * A qumráni arámi töredékek (`4Q201 1 ii` és `4Q204 1 i`) és a görög *Codex Panopolitanus* egybehangzóan őrizték meg a *„nem szegik meg parancsolatukat”* (*ou parabainousin ton idion horismon*) kifejezést, amely az isteni parancsolat (*mitzvah* / *pekudah*) és a természeti törvény egységét fejezi ki.
@@ -112,7 +112,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A természet engedelmessége és az ember Tóra-szegése (1–4. vers):**
-  * Az **1 **Henoch** 2–5** érvelése itt éri el csúcspontját: míg az égitestek, a fák, a tengerek és a folyók maradéktalanul engedelmeskednek a teremtői parancsnak (*pekudah* / **Bereshit 1**), addig a bűnös emberek megszegték **YHWH** parancsolatait (*pekudateih de-YHWH* / gör. *entolas autou*) és gőgös szavakat szóltak ellene (vö. **[Yehudah 1,15–16](../../brit-chadashah/26-yehudah/01.md#v-15)**).
+  * Az **1 Henoch 2–5** érvelése itt éri el csúcspontját: míg az égitestek, a fák, a tengerek és a folyók maradéktalanul engedelmeskednek a teremtői parancsnak (*pekudah* / **Bereshit 1**), addig a bűnös emberek megszegték **YHWH** parancsolatait (*pekudateih de-YHWH* / gör. *entolas autou*) és gőgös szavakat szóltak ellene (vö. **[Yehudah 1,15–16](../../brit-chadashah/26-yehudah/01.md#v-15)**).
 * **A Hegyi Beszéd boldogmondásának ószövetségi–qumráni előzménye (7. vers):**
   * Az **5,7** kijelentése (*„a választottaknak világosság, öröm és békesség lesz, és ők öröklik majd a földet”* – *ve-hinnun jirtun ar'a*) közvetlenül a **[Tehillim 37,11](../../tanakh/27-tehillim/37.md#v-11)** (*„a szelídek öröklik a földet”*) ígéretét viszi tovább, amelyet **Yehoshua** a **[Mattitjáhú 5,5](../../brit-chadashah/01-mattitjahu/05.md#v-5)**-ben idéz.
 * **Tóra-jogi megkülönböztetés: tévedésből vs. szándékos gőgből elkövetett bűn (8. vers):**
@@ -144,7 +144,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A *[Bereshit 6,1–4](../../tanakh/01-bereshit/06.md#v-1)* midrási kifejtése és újszövetségi visszhangja (1–6. vers):**
-  * Az **1 **Henoch** 6** a **[Bereshit 6,1–4](../../tanakh/01-bereshit/06.md#v-1)** (*„az Elohim fiai meglátták az emberek leányait, hogy szépek...”*) legrégebbi fennmaradt Második Szentély-kori (Kr. e. 3. századi) kibontása.
+  * Az **1 Henoch 6** a **[Bereshit 6,1–4](../../tanakh/01-bereshit/06.md#v-1)** (*„az Elohim fiai meglátták az emberek leányait, hogy szépek...”*) legrégebbi fennmaradt Második Szentély-kori (Kr. e. 3. századi) kibontása.
   * **Újszövetségi kapcsolatok (*[2Kefa 2,4](../../brit-chadashah/22-kefa-bet/02.md#v-4)*; *[Yehudah 1,6](../../brit-chadashah/26-yehudah/01.md#v-6)*):** Amikor **Kefa** és **Yehudah** arról ír, hogy az angyalok *„nem őrizték meg a maguk fejedelemségét, hanem elhagyták saját lakóhelyüket”* (*tēn idian archēn... to idion oikētērion*), és ezért az ítélet nagy napjára örök bilincsekben őriztetnek, közvetlenül erre a hagyományra utalnak vissza.
 * **Szójáték a Hermon-hegy nevével (6. vers):**
   * A qumráni arámi szöveg (`4Q201 1 iii 3–5` és `4Q202 1 ii 4–6`) pontosan megőrizte a héber–arámi etimológiai szójátékot: a **Hermon** (*Chermon*, חֶרְמוֹן) hegy neve az átok terhe alatt tett eskü (*cherem* / arám. *achrimu* = „átokkal elkötelezték magukat”) igéből származik.
@@ -173,7 +173,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A *Nefilim* / *Gibbarin* és a vérfogyasztás tilalma (1–6. vers):**
-  * Az **1 **Henoch** 7** összekapcsolja a **[Bereshit 6,4](../../tanakh/01-bereshit/06.md#v-4)** óriásait (*Nefilim* / *Gibborim*, arám. *gibbarin*) a **[Bereshit 6,11–13](../../tanakh/01-bereshit/06.md#v-11)**-ban leírt erőszakkal (*chamas*), amely az özönvizet előidézte.
+  * Az **1 Henoch 7** összekapcsolja a **[Bereshit 6,4](../../tanakh/01-bereshit/06.md#v-4)** óriásait (*Nefilim* / *Gibborim*, arám. *gibbarin*) a **[Bereshit 6,11–13](../../tanakh/01-bereshit/06.md#v-11)**-ban leírt erőszakkal (*chamas*), amely az özönvizet előidézte.
   * **Tóra-jogi kulcspont (5. vers – vérivás):** A szöveg kifejezetten kiemeli a **vér fogyasztását** (*ve-dama shatejn*), amely a **[Bereshit 9,4](../../tanakh/01-bereshit/09.md#v-4)** **Noach**-szövetségi alaptörvényének, a **[Vayikra 17,10–14](../../tanakh/03-vayikra/17.md#v-10)** Tóra-parancsának és az apostoli zsinat (**Ma'asei HaShlichim 15,20.29**) tilalmának legfőbb oka: a vérivás az özönvíz előtti démoni-óriási lázadás jele!
 * **Szövegkritikai megjegyzések (`4QEnᵃ` vs. Görög vs. Etióp):**
   * **1. vers (*„gyökerek és fák metszésére”*):** A qumráni arámi töredék (`4Q201 1 iii 15`) és a görög *Codex Panopolitanus* (*rhizotomias kai tas botanas*) megőrizte a mágikus-gyógynövényes varázslásra (*charashin ve-khishfin*, vö. **[Devarim 18,10–11](../../tanakh/05-devarim/18.md#v-10)**) vonatkozó kifejezést, amelyet az etióp szöveg *„fák és gyökerek ismeretére”* formában enyhített.
@@ -516,7 +516,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 - **Qumráni és görög szövegtanúk (*4QEnᶜ* – *4Q204* és *Chester Beatty–Michigan papirusz*):** A 105. fejezet szövege három nyelvi hagyományban – etióp (*Ge'ez*), görög (*Chester Beatty–Michigan papirusz*) és a holt-tengeri tekercsek **4Q204** (4QEnᶜ, 5 i) arámi töredékében – is tanúsított. A qumráni arámi kézirat megőrzi az 1. vers tanítói küldetését (*„bizonyságot tesznek a föld gyermekeinek bölcsességükről”*), amely lezárja a tulajdonképpeni *Henoch levelét* (92–105. fejezet).
-- **Szövegkritikai megjegyzés (2. vers – „Én és az Én Fiam”):** A 2. versben található híres kijelentés – *„Mert Én és az Én Fiam egyesülünk velük mindörökké”* (*esma ana wa-waldeya nitxabbar meslēhomu la-'ālam*) – az etióp kéziratokban és a 4. századi görög *Chester Beatty–Michigan papiruszban* (*egō gar kai ho huios mou*) is olvasható, míg a 4Q204 arámi töredék ezen a helyen sérült. A kifejezés teológiailag a **[Tehillim 2,7](../../tanakh/27-tehillim/02.md#v-7)** (*„Fiam vagy te, ma nemzettelek téged”*), a **Mishlé 30,4** (*„mi a neve, és mi a fiának a neve?”*) és az **1 **Henoch** 46–48** / **[Yochanan (János) 14,23](../../brit-chadashah/04-yochanan/14.md#v-23)** (*„hozzá megyünk, és lakóhelyet veszünk nála”*) messiási-szövetségi ígéretével áll összhangban.
+- **Szövegkritikai megjegyzés (2. vers – „Én és az Én Fiam”):** A 2. versben található híres kijelentés – *„Mert Én és az Én Fiam egyesülünk velük mindörökké”* (*esma ana wa-waldeya nitxabbar meslēhomu la-'ālam*) – az etióp kéziratokban és a 4. századi görög *Chester Beatty–Michigan papiruszban* (*egō gar kai ho huios mou*) is olvasható, míg a 4Q204 arámi töredék ezen a helyen sérült. A kifejezés teológiailag a **[Tehillim 2,7](../../tanakh/27-tehillim/02.md#v-7)** (*„Fiam vagy te, ma nemzettelek téged”*), a **Mishlé 30,4** (*„mi a neve, és mi a fiának a neve?”*) és az **1 Henoch 46–48** / **[Yochanan (János) 14,23](../../brit-chadashah/04-yochanan/14.md#v-23)** (*„hozzá megyünk, és lakóhelyet veszünk nála”*) messiási-szövetségi ígéretével áll összhangban.
 - **Tóra-jogi és prófétai küldetés (1–2. vers):** Az 1. vers az igazakat és bölcseket a népek tanítóivá és vezetőivé teszi (vö. [Daniel 12,3](../../tanakh/34-daniel/12.md#v-3); [Yeshayahu 2,2–3](../../tanakh/12-jeshajahu/02.md#v-2); 42,6; [Devarim 4,6](../../tanakh/05-devarim/04.md#v-6)), míg a 2. vers az **„egyenesség ösvényein”** (*fenāwita ret'* / héb. *derekh yashar*) való járáshoz köti a szövetségi békességet (*salām* / héb. *shalom*) és az isteni közösséget.
 
 
@@ -659,7 +659,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A mennyei kamrák megnyitása és a *Shalom–Emeth* egysége (1–2. vers):**
-  * Az **1 **Henoch** 11** a **[Devarim 28,12](../../tanakh/05-devarim/28.md#v-12)** (*„Megnyitja neked YHWH az ő jó kamráját, az eget, hogy esőt adjon földednek a maga idejében, és megáldja kezed minden munkáját”*) és a **Mal'akhi 3,10** szövetségi áldásformuláját viszi tovább a megújult teremtésre: a **békesség** (*shelam* / héb. *shalom*) és az **igazság** (*kushta* / héb. *emeth*) végleges egyesülésével (vö. **[Tehillim 85,11](../../tanakh/27-tehillim/85.md#v-11)**: *„Irgalom és igazság találkoznak, igazságosság és békesség csókolják egymást”*).
+  * Az **1 Henoch 11** a **[Devarim 28,12](../../tanakh/05-devarim/28.md#v-12)** (*„Megnyitja neked YHWH az ő jó kamráját, az eget, hogy esőt adjon földednek a maga idejében, és megáldja kezed minden munkáját”*) és a **Mal'akhi 3,10** szövetségi áldásformuláját viszi tovább a megújult teremtésre: a **békesség** (*shelam* / héb. *shalom*) és az **igazság** (*kushta* / héb. *emeth*) végleges egyesülésével (vö. **[Tehillim 85,11](../../tanakh/27-tehillim/85.md#v-11)**: *„Irgalom és igazság találkoznak, igazságosság és békesség csókolják egymást”*).
 
 
 ---
@@ -877,10 +877,10 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A teremtés kozmikus kamrái és a *Sheol / Tehom* határvidéke (1–8. vers):**
-  * Az **1 **Henoch** 17–19** az *Őrzők könyvének* első kozmikus utazása, amely az **[Iyov 26,5–10](../../tanakh/29-ijjov/26.md#v-5)** és **38,16–24** (*„Eljutottál-e a tenger forrásaihoz, jártál-e a mélység [tehom] legmélyén? Feltárultak-e előtted a halál kapui?”*) teremtéstani kérdéseire ad látnoki választ.
+  * Az **1 Henoch 17–19** az *Őrzők könyvének* első kozmikus utazása, amely az **[Iyov 26,5–10](../../tanakh/29-ijjov/26.md#v-5)** és **38,16–24** (*„Eljutottál-e a tenger forrásaihoz, jártál-e a mélység [tehom] legmélyén? Feltárultak-e előtted a halál kapui?”*) teremtéstani kérdéseire ad látnoki választ.
   * **Tóra- és prófétai párhuzamok:** A tűzfolyó (*nehar di nura*, 5. vers) a **[Daniel 7,10](../../tanakh/34-daniel/07.md#v-10)** (*nehar di-nur*) tróntermi képét viszi tovább a föld nyugati határára, míg a **6. vers** (*„ahová minden test vándorol”*) a bibliai **Sheol** (a holtak birodalma, **[Qohelet 9,10](../../tanakh/32-qohelet/09.md#v-10)**; **[Iyov 30,23](../../tanakh/29-ijjov/30.md#v-23)**) földrajzi elhelyezését írja le az ókori sémi világképben.
 * **Szövegkritikai megjegyzések (`4QEnᶜ` vs. Görög *Codex Panopolitanus*):**
-  * A qumráni arámi töredék (`4Q204 1 viii`) és a görög *Codex Panopolitanus* szorosan egybecseng: az **1. versben** a tüzes lények átváltozása (*„amikor akarták, emberhez hasonlóvá jelentek meg”*) az angyali megjelenések teofániai természetét magyarázza (vö. **[Bereshit 18,2](../../tanakh/01-bereshit/18.md#v-2)**; **[Shofetim 13,6](../../tanakh/07-shofetim/13.md#v-6)**; **[Ivrim 13,2](../../brit-chadashah/19-ivrim/13.md#v-2)**).
+  * A qumráni arámi töredékek (`4Q205 1 i` [17:1–2] és `4Q204 1 vii` vége) és a görög *Codex Panopolitanus* szorosan egybecsengenek (a 3–8. vers arámi alakjai a görög és etióp szöveg alapján rekonstruáltak): az **1. versben** a tüzes lények átváltozása (*„amikor akarták, emberhez hasonlóvá jelentek meg”*) az angyali megjelenések teofániai természetét magyarázza (vö. **[Bereshit 18,2](../../tanakh/01-bereshit/18.md#v-2)**; **[Shofetim 13,6](../../tanakh/07-shofetim/13.md#v-6)**; **[Ivrim 13,2](../../brit-chadashah/19-ivrim/13.md#v-2)**).
 
 
 ---
@@ -974,7 +974,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A *Tartarosz* és a hét főangyal (*[Chazon 1,4](../../brit-chadashah/27-chazon/01.md#v-4)*; *4,5*; *8,2*; *[2Kefa 2,4](../../brit-chadashah/22-kefa-bet/02.md#v-4)* – 1–8. vers):**
-  * Az **1 **Henoch** 20** a Második Szentély-kori zsidó angelológia alaplistája a Trón előtt álló hét szent angyalról (**[Chazon 8,2](../../brit-chadashah/27-chazon/08.md#v-2)**: *„láttam a hét angyalt, akik Elohim előtt állnak”*), akik közül név szerint a **Daniel** könyvéből ismert **Mikha'el** (az őrző fejedelem **Yisrael** felett, **[Daniel 12,1](../../tanakh/34-daniel/12.md#v-1)**) és **Gavri'el** (**[Daniel 8,16](../../tanakh/34-daniel/08.md#v-16)**; **9,21**; **[Lukas 1,19](../../brit-chadashah/03-lukas/01.md#v-19).26**) áll a kánonban.
+  * Az **1 Henoch 20** a Második Szentély-kori zsidó angelológia alaplistája a Trón előtt álló hét szent angyalról (**[Chazon 8,2](../../brit-chadashah/27-chazon/08.md#v-2)**: *„láttam a hét angyalt, akik Elohim előtt állnak”*), akik közül név szerint a **Daniel** könyvéből ismert **Mikha'el** (az őrző fejedelem **Yisrael** felett, **[Daniel 12,1](../../tanakh/34-daniel/12.md#v-1)**) és **Gavri'el** (**[Daniel 8,16](../../tanakh/34-daniel/08.md#v-16)**; **9,21**; **[Lukas 1,19](../../brit-chadashah/03-lukas/01.md#v-19).26**) áll a kánonban.
   * **Nyelvtörténeti kulcs (*[2Kefa 2,4](../../brit-chadashah/22-kefa-bet/02.md#v-4)*):** A **2. versben** a görög *Codex Panopolitanus* pontosan ugyanazt a *Tartarosz* (*epi tou kosmou kai tou Tartarou*) szakkifejezést használja a bukott őrzők mélységbeli börtönére, amelynek igés alakját (*tartarōsas*) **[2Kefa 2,4](../../brit-chadashah/22-kefa-bet/02.md#v-4)** alkalmazza!
 * **Szövegkritikai megjegyzések (`4QEnᶜ` vs. Görög *Codex Panopolitanus* vs. Etióp):**
   * A qumráni arámi töredék (`4Q204 1 ix`) és a görög *Codex Panopolitanus* (amely megőrizte a **8. verset** és **Remiel** nevét!) teljesebb a legtöbb etióp kéziratnál, amelyek közül sok csak hat angyalt sorol fel, kihagyva a feltámadás fölé rendelt **Remiel**-t.
@@ -1051,7 +1051,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A holtak lelkeinek elkülönített kamrái és *[Lukas 16,22–26](../../brit-chadashah/03-lukas/16.md#v-22)* (1–13. vers):**
-  * Az **1 **Henoch** 22** a Második Szentély-kori zsidóság *Sheol / Hadész* felfogásának legfontosabb dokumentuma: a halál és a feltámadás (*jom dina rabba*) közötti köztes állapotban a lelkek nem egyetlen egyforma homályban vannak, hanem **élesen elkülönítve** (*mitpareshin*):
+  * Az **1 Henoch 22** a Második Szentély-kori zsidóság *Sheol / Hadész* felfogásának legfontosabb dokumentuma: a halál és a feltámadás (*jom dina rabba*) közötti köztes állapotban a lelkek nem egyetlen egyforma homályban vannak, hanem **élesen elkülönítve** (*mitpareshin*):
     1. Az igazak lelkei világos, élő vízforrással (*me'in mejja nehirah*, 3., 11. vers) ellátott kamrában pihennek – pontosan ez a képi háttere **Yehoshua** példázatának a **[Lukas 16,22–26](../../brit-chadashah/03-lukas/16.md#v-22)**-ban, ahol a szegény Lázár *Avraham kebelében* vigasztalódik, míg a gazdag a gyötrelem helyén szomjazik egyetlen csepp vízre, és a két oldal között áthidalhatatlan elkülönítés (*chasma mega* = „nagy szakadék”) húzódik!
 * **Hável vérének/lelkének kiáltása és *[Ivrim 11,4](../../brit-chadashah/19-ivrim/11.md#v-4)*; *12,24* (7–9. vers):**
   * A **[Bereshit 4,10](../../tanakh/01-bereshit/04.md#v-10)** (*„testvéred vérének szava kiált hozzám a földről”*) nyomán **Hável** (Ábel) lelke mindaddig vádol a mennyei bíróság előtt, amíg **Kajin** igazságtalan magva el nem tűnik – erre utal az **[Ivrim 11,4](../../brit-chadashah/19-ivrim/11.md#v-4)** (*„hit által még holta után is beszél”*), a **12,24** (*„Hável vérénél jobbat beszélő vér”*) és a **[Chazon 6,9–10](../../brit-chadashah/27-chazon/06.md#v-9)** az oltár alatt kiáltó mártírok lelkeiről!
@@ -1158,7 +1158,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **Yerushalayim mint a *föld közepe* (*Tabbur ha-Aretz*) és topográfiai pontossága (1–5. vers):**
-  * Az **1 **Henoch** 26** egyetlen név kimondása nélkül is tűpontos leírását adja **Yerushalayim** ókori domborzatának (vö. **[Yechezkel 5,5](../../tanakh/14-jechezkel/05.md#v-5)**; **38,12** – *tabbur ha-aretz*, „a föld köldöke/közepe”):
+  * Az **1 Henoch 26** egyetlen név kimondása nélkül is tűpontos leírását adja **Yerushalayim** ókori domborzatának (vö. **[Yechezkel 5,5](../../tanakh/14-jechezkel/05.md#v-5)**; **38,12** – *tabbur ha-aretz*, „a föld köldöke/közepe”):
     1. **A szent hegy (2. vers):** A **Mórijjá / Templomhegy**, amelynek keleti lábánál fakad a **Gihon-forrás** és dél felé folyik a **Kidron-patak**.
     2. **A keleti hegy (3. vers):** Az **Olajfák hegye** (*Har ha-Zeitim*), amelyet a mély, keskeny **Kidron-völgy** (*chalal amik ve-la peti*) választ el a Templomhegytől.
     3. **A nyugati alacsonyabb hegy és a száraz völgy (4. vers):** A délnyugati domb és a tőle délre húzódó száraz, sziklás **Ben-Hinnom völgye** (*Ge-Hinnom* / **Gehenna**)!
@@ -1206,7 +1206,7 @@
 ### Szövegkritikai, teológiai és jogi elemzés
 
 * **A sivatagi vízforrások és az édeni kertek előtere (1–3. vers):**
-  * Az **1 **Henoch** 28–32** fejezetek **Henoch** keleti utazását írják le **Yerushalayim**-ból (*a föld közepéből*, **[1 Henoch 26,1](26.md#v-1)**) a Júdeai-sivatagon és az Arab-félsziget fűszertermő vidékein át egészen a keleti **Igazságosság Paradicsomáig** (*Pardes Kushta*, **[1 Henoch 32,3](32.md#v-3)**).
+  * Az **1 Henoch 28–32** fejezetek **Henoch** keleti utazását írják le **Yerushalayim**-ból (*a föld közepéből*, **[1 Henoch 26,1](26.md#v-1)**) a Júdeai-sivatagon és az Arab-félsziget fűszertermő vidékein át egészen a keleti **Igazságosság Paradicsomáig** (*Pardes Kushta*, **[1 Henoch 32,3](32.md#v-3)**).
 * **Szövegkritikai megjegyzések (Görög *Codex Panopolitanus* vs. Etióp):**
   * A görög *Codex Panopolitanus* (*erēmon ousan monēn*) pontosan megőrizte a **[Bereshit 2,5–6](../../tanakh/01-bereshit/02.md#v-5)** teremtéstörténeti képét idéző motívumot, amelyben a pusztaságot nem emberi öntözés, hanem a fentről fakadó víz és harmat (*tal*) táplálja.
 
