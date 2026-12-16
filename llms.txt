@@ -6,3 +6,4 @@
 ## Teljes letölthető korpuszfájlok (versek + fejezetvégi elemzések)
 - [Tanakh (Ószövetség) teljes korpusz](llms-tanakh.txt)
 - [Brit Chadashah (Újszövetség) teljes korpusz](llms-brit-chadashah.txt)
+- [Második Szentély-kori iratok (1 Henoch stb.) teljes korpusz](llms-masodik-szentely.txt)
