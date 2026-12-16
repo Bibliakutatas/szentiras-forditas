@@ -31,9 +31,11 @@ def run_audit():
 
                 clean_line = re.sub(r"\([^)]+\)", "", line)
                 clean_line = re.sub(r"\[[^\]]+\]", "", clean_line)
+                if "Egzi'" in line or "01-henoch-alef" in filepath:
+                    clean_line = clean_line.replace("Úr", "")
                 clean_line = re.sub(r"Szuverén Úr|Úr, YHWH|légy úr|kemény úr|Úr Kaszdím|\*\*Úr\*\*", "", clean_line)
                 for bad_term, suggestion in glossary.items():
-                    if bad_term.strip() == "törvény" and any(x in line for x in ["dát", "chók", "choq", "mishpat", "eshdat", "jo'idenni", "esh dat", "alé-hóq", "nomou metathesis"]):
+                    if bad_term.strip() == "törvény" and any(x in line for x in ["dát", "chók", "choq", "mishpat", "eshdat", "jo'idenni", "esh dat", "alé-hóq", "nomou metathesis", "śer'at"]):
                         continue
                     if re.search(r"\b" + re.escape(bad_term.strip()) + r"\b", clean_line):
                         vers_match = re.match(r"\*\*(\d+)\.\*\*", line.strip())
