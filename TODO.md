@@ -52,3 +52,25 @@
 ## 7. v2.0 Második Szentély-kori iratok és linkelő-fejlesztés (2026.12.15.)
 - [x] **1 Henoch (Etióp Henoch könyve / Sefer Chanoch Alef) lezárása:** Mind az 5 fő könyv (*Őrzők könyve*, *Példázatok könyve*, *Csillagászati könyv*, *Álomlátások könyve*, *Henoch levele és függelékek*) elkészült és publikálva.
 - [x] **Kereszthivatkozás-linkelő (`linkify_md.py` és `book_map.json`) bővítése:** A `henoch-alef` útvonal, valamint a `Mattitjáhú`, `Yirmeyahu`, `Yeshayahu`, `Yechezkel`, `Chazon`, `1–2Tesalonikim` és `1–2Kefa` aliasok bekötése a build-szintű linkelőbe.
+
+## 8. v2.1 Parashot-alapú olvashatósági és szövegkritikai audit (2026.12.24.)
+
+### Standardizált szövegkorrekciós metódus (fejezetenkénti / Parashah-ciklus)
+Minden érintett **Parashah** (Tóra + teljes Haftarah-fejezetek + teljes Brit Chadashah párhuzamfejezetek) átvizsgálása az alábbi 5 lépésben történik:
+1. **Eredeti nyelvi & LSB (Legacy Standard Bible) kontroll:** A héber MT / görög NA28–TR szöveg és a szó szerinti LSB fordítás összevetése a pontatlan vagy félrevezető kifejezések kiszűrésére (pl. *Qohelet 9:11* `pega` = „váratlan esemény”, nem pogány „sors”).
+2. **Károli-archaizmusok és szenvedő szerkezetek kiváltása:** A régies igealakok és ragok (*és lészen, jer, bemégy, egyék, neveztessék, tapostatik, megölettek, hiányozzék, haldokolván, elébe helyezte*) cseréje tiszta, gördülékeny, modern magyar fogalmazásra, a `MESTER_UTASITAS.md` terminológiai tiltólistájának (*bűnbánat* -> *visszafordulás*, *megtérés* -> *visszatérés*) szigorú betartásával.
+3. **Zárójel-fegyelem (`MESTER_UTASITAS.md` 3. pont) és név-egységesítés:** A `(*héber/görög átírás*)` zárójelekből a hosszú magyar magyarázó próza és a duplázott névismétlések eltávolítása; a szövegkritikai variánsok (`[LXX: ...]`, `[Ketiv: ..., Qere: ...]`) egységes szögletes zárójelbe tétele; az Y-alapú héber átírás (*Yitzchak, Kenaan, Midyan, Shechem, Shimshon*) és a fraktúr papirusz-jelölések (**𝔓⁴⁶**, **𝔓⁶⁶**) érvényesítése.
+4. **Kereszthivatkozások belinkelése (`linkify_md.py`):** A fejezetvégi elemzésekben szereplő hagyományos könyvnevek (`1 Krónikák` -> `1Divré HaJamim`, `Zsidók` -> `Ivrim`, `Jelenések` -> `Chazon Yochanan`, `Galata` -> `Galatim`) egységesítése, majd a `linkify_md.py` futtatása.
+5. **Audit, szótár-újraépítés és publikálás (`./frissit.sh`):** Az `audit_check.py` (0 hiba), a STEPBible szótár (`build_lexicon.py`), az AI korpuszfájlok (`generate_llms_txt.py`), a Git commit/push és az élő `mkdocs gh-deploy` futtatása.
+
+### Aktuális állapot (2026.12.24. zárás)
+- [x] **Technikai & globális korpusz-tisztítás:**
+  - [x] `reading-mode.js`: Olvas / Tanul mód javítása az alcímes fejezetekre (pl. `Tehillim 119`).
+  - [x] `fix_names.py` & `audit_check.py`: Korpuszszintű Y-alapú név- és zárójeles szóismétlés-tisztítás (741 fájl, 0 kritikus hiba).
+  - [x] Kiterjesztett elemzés-audit (199 fájl): `bűnbánat*` -> `visszafordulás*` (80 találat) és papirusz-jelölések (`P⁴⁶` -> `𝔓⁴⁶`, 306 találat) egységesítése.
+- [x] **Egyedi fejezetek átvizsgálása:**
+  - [x] `Tehillim 119` (teljes 176 vers + Ketiv/Qere + átírások).
+  - [x] `Qohelet 9` (különös tekintettel a 9:11 `pega` H6294 elemzésére).
+- [x] **Parashot 1–12 (*Bereshit* teljes könyve, Bereshit 1:1–50:26):** Teljes körűen átvizsgálva, beleértve a 12. Parashah (*Vayechi*) Haftarah (`1Melakhim 2`) és Brit Chadashah (`Yochanan 13`, `Ivrim 11`) teljes fejezeteit.
+- [x] **Parashah 13 (*Shemot*, Shemot 1:1–6:1):** Teljes körűen átvizsgálva, beleértve a Haftarah (`Yeshayahu 27`, `28`, `29`) és Brit Chadashah (`Mattitjáhú 22`, `Ma'asei HaShlichim 7`) teljes fejezeteit.
+- [ ] **Következő lépés – Parashah 14 (*Va'era*):** `Shemot 6:2–9:35` + Haftarah (`Yechezkel 28–29`) + Brit Chadashah (`Romiyim 9`) átvizsgálása a fenti 5 lépéses metódus alapján.
