@@ -9,7 +9,7 @@ CRITICAL_CHECKS = {
         re.IGNORECASE,
     ),
     "Kevert névátírás": re.compile(
-        r"\b(?:Mattityahu|Korinthus|Izráel|Jézus|Mózes|Ábrahám)\b"
+        r"(?<!\[)\b(?:Mattityahu|Izráel|Jézus|Mózes|Ábrahám|Egyiptom|Jeruzsálem|Bammidbar)\b(?!\])"
     ),
     "Eltérő igealak (egyék)": re.compile(
         r"\begyék\b"

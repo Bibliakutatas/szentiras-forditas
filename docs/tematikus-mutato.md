@@ -15,7 +15,7 @@ Ez a tematikus mutató **A Bibliát Kutatom** szöveghű fordításának fő teo
 ## 2. A Szövetségek (*Britot*) rendszere
 
 * **Nóé szövetsége (egyetemes megőrzés):** [Bereshit 9](tanakh/01-bereshit/09.md)
-* **Ábrahám szövetsége (ígéret, hit és körülmetélés):** [Bereshit 12](tanakh/01-bereshit/12.md), [Bereshit 15](tanakh/01-bereshit/15.md), [Bereshit 17](tanakh/01-bereshit/17.md), [Romiyim 4](brit-chadashah/06-romiyim/04.md), [Galatim 3](brit-chadashah/09-galatim/03.md)
+* **Avraham szövetsége (ígéret, hit és körülmetélés):** [Bereshit 12](tanakh/01-bereshit/12.md), [Bereshit 15](tanakh/01-bereshit/15.md), [Bereshit 17](tanakh/01-bereshit/17.md), [Romiyim 4](brit-chadashah/06-romiyim/04.md), [Galatim 3](brit-chadashah/09-galatim/03.md)
 * **Sínai szövetség (Tóra és papság):** [Shemot 19](tanakh/02-shemot/19.md), [Shemot 20](tanakh/02-shemot/20.md), [Shemot 24](tanakh/02-shemot/24.md), [Devarim 29](tanakh/05-devarim/29.md)
 * **David szövetsége (örök királyság):** [2Shmuel 7](tanakh/09-shmuel-bet/07.md), [Tehillim 89](tanakh/27-tehillim/89.md), [Lukas 1](brit-chadashah/03-lukas/01.md)
 * **Az Új Szövetség (*Brit Chadashah*) ígérete és beteljesedése:** [Yirmeyahu 31](tanakh/13-jirmijahu/31.md), [Yechezkel 36](tanakh/14-jechezkel/36.md), [Lukas 22](brit-chadashah/03-lukas/22.md), [Ivrim 8](brit-chadashah/19-ivrim/08.md)
@@ -42,4 +42,4 @@ Ez a tematikus mutató **A Bibliát Kutatom** szöveghű fordításának fő teo
 
 * **Yisrael kiválasztása és helyreállítása:** [Devarim 7](tanakh/05-devarim/07.md), [Yeshayahu 11](tanakh/12-jeshajahu/11.md), [Romiyim 9](brit-chadashah/06-romiyim/09.md), [Romiyim 11](brit-chadashah/06-romiyim/11.md)
 * **A nemzetek beoltása és közös öröksége:** [Yeshayahu 2](tanakh/12-jeshajahu/02.md), [Yeshayahu 56](tanakh/12-jeshajahu/56.md), [Maasei HaShlichim 15](brit-chadashah/05-maasei-hashlichim/15.md), [Efesim 2](brit-chadashah/10-efesim/02.md)
-* **YHWH napja, ítélet és az Új Jeruzsálem:** [Yoel 3](tanakh/16-joel/03.md), [Zekharjah 14](tanakh/25-zekharjah/14.md), [Mattitjahu 24](brit-chadashah/01-mattitjahu/24.md), [Chazon 21](brit-chadashah/27-chazon/21.md), [Chazon 22](brit-chadashah/27-chazon/22.md)
+* **YHWH napja, ítélet és az Új Yerushalayim:** [Yoel 3](tanakh/16-joel/03.md), [Zekharjah 14](tanakh/25-zekharjah/14.md), [Mattitjahu 24](brit-chadashah/01-mattitjahu/24.md), [Chazon 21](brit-chadashah/27-chazon/21.md), [Chazon 22](brit-chadashah/27-chazon/22.md)
